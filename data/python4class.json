@@ -1,7 +1,7 @@
 {
   "repo": "python4class",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-20T15:00:10.547789+00:00",
+  "last_updated": "2026-11-22T15:00:05.687315+00:00",
   "stars": 0,
   "forks": 0,
   "description": "A 'how to guide' to use python for analytics, with frontend tools and a guide on choosing hosting options",
@@ -1119,6 +1119,18 @@
       "uniques": 0
     },
     "2026-11-18": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-20": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-21": {
       "count": 0,
       "uniques": 0
     }
@@ -2239,9 +2251,27 @@
     "2026-11-18": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-19": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-20": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-21": {
+      "count": 1,
+      "uniques": 1
     }
   },
-  "referrers": [],
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
   "paths": [
     {
       "path": "/vishalsachdev/python4class",

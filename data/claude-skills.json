@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-20T15:00:10.547789+00:00",
+  "last_updated": "2026-11-22T15:00:05.687315+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1125,6 +1125,14 @@
     "2026-11-19": {
       "count": 26,
       "uniques": 7
+    },
+    "2026-11-20": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-11-21": {
+      "count": 21,
+      "uniques": 19
     }
   },
   "clones": {
@@ -2247,13 +2255,21 @@
     "2026-11-19": {
       "count": 9,
       "uniques": 8
+    },
+    "2026-11-20": {
+      "count": 26,
+      "uniques": 20
+    },
+    "2026-11-21": {
+      "count": 19,
+      "uniques": 13
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 20,
-      "uniques": 19
+      "count": 19,
+      "uniques": 18
     },
     {
       "referrer": "aocr.org",
@@ -2340,20 +2356,14 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 41,
-      "uniques": 36
+      "count": 43,
+      "uniques": 37
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
       "title": "/tree/main/chapter-content-generator",
       "count": 8,
       "uniques": 8
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
-      "title": "/blob/main/mermaid-generator/SKILL.md",
-      "count": 8,
-      "uniques": 7
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/agentic-validators",
@@ -2398,8 +2408,8 @@
       "uniques": 6
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/paper-writing/SKILL.md",
-      "title": "/blob/main/paper-writing/SKILL.md",
+      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
+      "title": "/blob/main/mermaid-generator/SKILL.md",
       "count": 5,
       "uniques": 5
     },
@@ -2408,6 +2418,12 @@
       "title": "/tree/main/linkedin-announcement-generator",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/paper-writing/SKILL.md",
+      "title": "/blob/main/paper-writing/SKILL.md",
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/paper-writing",
@@ -2434,16 +2450,16 @@
       "uniques": 3
     },
     {
-      "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
-      "title": "/tree/main/quiz-generator",
-      "count": 4,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/claude-skills/tree/main",
       "title": "/tree/main",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
+      "title": "/tree/main/quiz-generator",
+      "count": 3,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/remotion-best-practices/rules/can-decode.md",
