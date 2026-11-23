@@ -1,7 +1,7 @@
 {
   "repo": "codifykids",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-22T15:00:05.687315+00:00",
+  "last_updated": "2026-11-23T15:00:12.316586+00:00",
   "stars": 0,
   "forks": 0,
   "description": "CodifyKids static site (migrated from Wix), hosted on GitHub Pages",
@@ -619,6 +619,10 @@
       "uniques": 0
     },
     "2026-11-21": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-22": {
       "count": 0,
       "uniques": 0
     }
@@ -1239,6 +1243,10 @@
     "2026-11-21": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-11-22": {
+      "count": 3,
+      "uniques": 3
     }
   },
   "referrers": [],

@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-22T15:00:05.687315+00:00",
+  "last_updated": "2026-11-23T15:00:12.316586+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Spec for turning NanoClaw into a multi-channel AI academic program coordinator. Spec-only \u2014 fork NanoClaw and feed SPEC.md to your coding agent.",
@@ -897,6 +897,10 @@
     "2026-11-21": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-11-22": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -1791,6 +1795,10 @@
     "2026-11-21": {
       "count": 525,
       "uniques": 89
+    },
+    "2026-11-22": {
+      "count": 424,
+      "uniques": 92
     }
   },
   "referrers": [
@@ -1814,8 +1822,8 @@
     {
       "path": "/vishalsachdev/programos",
       "title": "Overview",
-      "count": 9,
-      "uniques": 5
+      "count": 10,
+      "uniques": 6
     },
     {
       "path": "/vishalsachdev/programos/blob/main/ARCHITECTURE.md",

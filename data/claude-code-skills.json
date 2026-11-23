@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-22T15:00:05.687315+00:00",
+  "last_updated": "2026-11-23T15:00:12.316586+00:00",
   "stars": 4,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
@@ -1133,6 +1133,10 @@
     "2026-11-21": {
       "count": 4,
       "uniques": 1
+    },
+    "2026-11-22": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2263,6 +2267,10 @@
     "2026-11-21": {
       "count": 10,
       "uniques": 7
+    },
+    "2026-11-22": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "referrers": [
@@ -2321,8 +2329,8 @@
     {
       "path": "/vishalsachdev/claude-code-skills",
       "title": "Overview",
-      "count": 17,
-      "uniques": 15
+      "count": 16,
+      "uniques": 14
     },
     {
       "path": "/vishalsachdev/claude-code-skills/blob/main/skills/start-session/SKILL.md",
@@ -2747,6 +2755,12 @@
     {
       "path": "/vishalsachdev/claude-code-skills/blob/HEAD/skills/paper-writing/assets/conference-paper-template.md",
       "title": "/blob/HEAD/skills/paper-writing/assets/conference-paper-template.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/blob/HEAD/skills/paper-writing/references/ELITE-PAPERS.md",
+      "title": "/blob/HEAD/skills/paper-writing/references/ELITE-PAPERS.md",
       "count": 1,
       "uniques": 1
     }

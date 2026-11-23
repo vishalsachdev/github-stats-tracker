@@ -1,7 +1,7 @@
 {
   "repo": "meckler-exchange-sim",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-22T15:00:05.687315+00:00",
+  "last_updated": "2026-11-23T15:00:12.316586+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Interactive simulation of Meckler's six-stage exchange model (JPIM RF 2026)",
@@ -225,6 +225,10 @@
     "2026-11-21": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-22": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -447,8 +451,19 @@
     "2026-11-21": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-11-22": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [],
-  "paths": []
+  "paths": [
+    {
+      "path": "/vishalsachdev/meckler-exchange-sim",
+      "title": "Overview",
+      "count": 1,
+      "uniques": 1
+    }
+  ]
 }

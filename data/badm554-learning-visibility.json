@@ -1,7 +1,7 @@
 {
   "repo": "badm554-learning-visibility",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-22T15:00:05.687315+00:00",
+  "last_updated": "2026-11-23T15:00:12.316586+00:00",
   "stars": 0,
   "forks": 0,
   "description": "How BADM 554 makes student reasoning visible with GitHub, AI-assisted review and Canvas: findings, audio overview and process note",
@@ -167,6 +167,10 @@
       "uniques": 0
     },
     "2026-11-21": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-22": {
       "count": 0,
       "uniques": 0
     }
@@ -335,6 +339,10 @@
     "2026-11-21": {
       "count": 7,
       "uniques": 6
+    },
+    "2026-11-22": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "referrers": [
