@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-23T15:00:12.316586+00:00",
+  "last_updated": "2026-11-24T15:00:12.084099+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Spec for turning NanoClaw into a multi-channel AI academic program coordinator. Spec-only \u2014 fork NanoClaw and feed SPEC.md to your coding agent.",
@@ -901,6 +901,10 @@
     "2026-11-22": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-11-23": {
+      "count": 6,
+      "uniques": 1
     }
   },
   "clones": {
@@ -1799,6 +1803,10 @@
     "2026-11-22": {
       "count": 424,
       "uniques": 92
+    },
+    "2026-11-23": {
+      "count": 62,
+      "uniques": 12
     }
   },
   "referrers": [
@@ -1809,7 +1817,7 @@
     },
     {
       "referrer": "programos.illinihunt.org",
-      "count": 3,
+      "count": 4,
       "uniques": 2
     },
     {
@@ -1846,6 +1854,12 @@
     {
       "path": "/vishalsachdev/programos/commits/main",
       "title": "/commits/main",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
+      "title": "/blob/main/docs/12-governance.md",
       "count": 2,
       "uniques": 1
     },
@@ -1940,12 +1954,6 @@
       "uniques": 1
     },
     {
-      "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
-      "title": "/blob/main/docs/12-governance.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
       "path": "/vishalsachdev/programos/actions",
       "title": "/actions",
       "count": 1,
@@ -1966,6 +1974,18 @@
     {
       "path": "/vishalsachdev/programos/issues/35",
       "title": "/issues/35",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/evals/fixtures/read-path-v1/questions.md",
+      "title": "/blob/main/docs/evals/fixtures/read-path-v1/questions.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/framework/README.md",
+      "title": "/blob/main/docs/framework/README.md",
       "count": 1,
       "uniques": 1
     }

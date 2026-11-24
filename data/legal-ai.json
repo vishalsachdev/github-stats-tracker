@@ -1,7 +1,7 @@
 {
   "repo": "legal-ai",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-23T15:00:12.316586+00:00",
+  "last_updated": "2026-11-24T15:00:12.084099+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Guest lecture materials: Teaching law students to build AI skills for legal practice (class action litigation)",
@@ -1127,6 +1127,10 @@
       "uniques": 0
     },
     "2026-11-22": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-23": {
       "count": 0,
       "uniques": 0
     }
@@ -2255,6 +2259,10 @@
     "2026-11-22": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-23": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "referrers": [

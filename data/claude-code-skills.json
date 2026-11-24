@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-23T15:00:12.316586+00:00",
+  "last_updated": "2026-11-24T15:00:12.084099+00:00",
   "stars": 4,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
@@ -1137,6 +1137,10 @@
     "2026-11-22": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-23": {
+      "count": 6,
+      "uniques": 3
     }
   },
   "clones": {
@@ -2271,6 +2275,10 @@
     "2026-11-22": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-11-23": {
+      "count": 12,
+      "uniques": 10
     }
   },
   "referrers": [
@@ -2329,7 +2337,7 @@
     {
       "path": "/vishalsachdev/claude-code-skills",
       "title": "Overview",
-      "count": 16,
+      "count": 17,
       "uniques": 14
     },
     {
@@ -2435,6 +2443,18 @@
       "uniques": 2
     },
     {
+      "path": "/vishalsachdev/claude-code-skills/tree/main/skills",
+      "title": "/tree/main/skills",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/SKILL.md",
+      "title": "/blob/main/skills/paper-writing/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/vishalsachdev/claude-code-skills/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/paper-writing/SKILL.md",
       "title": "/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/paper-writing/SKILL.md",
       "count": 1,
@@ -2443,12 +2463,6 @@
     {
       "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/references/ELITE-PAPERS.md",
       "title": "/blob/main/skills/paper-writing/references/ELITE-PAPERS.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-code-skills/tree/main/skills",
-      "title": "/tree/main/skills",
       "count": 1,
       "uniques": 1
     },
@@ -2479,12 +2493,6 @@
     {
       "path": "/vishalsachdev/claude-code-skills/blob/main/README.md",
       "title": "/blob/main/README.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/SKILL.md",
-      "title": "/blob/main/skills/paper-writing/SKILL.md",
       "count": 1,
       "uniques": 1
     },
@@ -2761,6 +2769,12 @@
     {
       "path": "/vishalsachdev/claude-code-skills/blob/HEAD/skills/paper-writing/references/ELITE-PAPERS.md",
       "title": "/blob/HEAD/skills/paper-writing/references/ELITE-PAPERS.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/agentic-eval-first-development/references/scoring-rubrics.md",
+      "title": "/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/agentic-eval-first-development/references/scoring-rubrics.md",
       "count": 1,
       "uniques": 1
     }

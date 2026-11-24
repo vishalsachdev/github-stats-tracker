@@ -1,7 +1,7 @@
 {
   "repo": "ai-impact",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-23T15:00:12.316586+00:00",
+  "last_updated": "2026-11-24T15:00:12.084099+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Research on AI's impact: platform usage patterns, demographics, global inequality, and enterprise adoption from frontier labs",
@@ -1137,6 +1137,10 @@
     "2026-11-22": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-23": {
+      "count": 5,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2271,6 +2275,10 @@
     "2026-11-22": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-23": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "referrers": [
@@ -2325,6 +2333,36 @@
     {
       "path": "/vishalsachdev/ai-impact/tree/main/articles",
       "title": "/tree/main/articles",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/ai-impact/blob/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/05-enterprise-vs-consumer/sources.md",
+      "title": "/blob/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/05-enterprise-vs-consumer/sources.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/ai-impact/blob/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/06-use-case-evolution/data.md",
+      "title": "/blob/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/06-use-case-evolution/data.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/ai-impact/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research",
+      "title": "/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/ai-impact/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/05-enterprise-vs-consumer",
+      "title": "/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/05-enterprise-vs-consumer",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/ai-impact/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/06-use-case-evolution",
+      "title": "/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/06-use-case-evolution",
       "count": 1,
       "uniques": 1
     }
