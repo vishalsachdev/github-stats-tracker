@@ -1,7 +1,7 @@
 {
   "repo": "ai-impact",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-24T15:00:12.084099+00:00",
+  "last_updated": "2026-11-26T15:08:18.327549+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Research on AI's impact: platform usage patterns, demographics, global inequality, and enterprise adoption from frontier labs",
@@ -1141,6 +1141,14 @@
     "2026-11-23": {
       "count": 5,
       "uniques": 1
+    },
+    "2026-11-24": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-11-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2279,6 +2287,14 @@
     "2026-11-23": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-11-24": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-11-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [
@@ -2363,6 +2379,12 @@
     {
       "path": "/vishalsachdev/ai-impact/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/06-use-case-evolution",
       "title": "/tree/2743e44d759cf82f8722ae2e7eb3c1162ad940c1/ai-usage-research/06-use-case-evolution",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/ai-impact/blob/main/ai-capabilities-research/03-academic-task-benchmarks/data.md",
+      "title": "/blob/main/ai-capabilities-research/03-academic-task-benchmarks/data.md",
       "count": 1,
       "uniques": 1
     }

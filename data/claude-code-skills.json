@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-24T15:00:12.084099+00:00",
+  "last_updated": "2026-11-26T15:08:18.327549+00:00",
   "stars": 4,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
@@ -1141,6 +1141,14 @@
     "2026-11-23": {
       "count": 6,
       "uniques": 3
+    },
+    "2026-11-24": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-11-25": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "clones": {
@@ -2279,6 +2287,14 @@
     "2026-11-23": {
       "count": 12,
       "uniques": 10
+    },
+    "2026-11-24": {
+      "count": 20,
+      "uniques": 17
+    },
+    "2026-11-25": {
+      "count": 17,
+      "uniques": 15
     }
   },
   "referrers": [
@@ -2428,7 +2444,7 @@
       "path": "/vishalsachdev/claude-code-skills/tree/HEAD/skills/paper-writing",
       "title": "/tree/HEAD/skills/paper-writing",
       "count": 2,
-      "uniques": 1
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-code-skills/blob/main/skills/wrap-up-session/SKILL.md",

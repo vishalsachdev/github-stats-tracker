@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-24T15:00:12.084099+00:00",
+  "last_updated": "2026-11-26T15:08:18.327549+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1141,6 +1141,14 @@
     "2026-11-23": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-11-24": {
+      "count": 11,
+      "uniques": 10
+    },
+    "2026-11-25": {
+      "count": 14,
+      "uniques": 11
     }
   },
   "clones": {
@@ -2279,13 +2287,21 @@
     "2026-11-23": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-24": {
+      "count": 8,
+      "uniques": 7
+    },
+    "2026-11-25": {
+      "count": 5,
+      "uniques": 4
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 27,
-      "uniques": 19
+      "count": 23,
+      "uniques": 17
     },
     {
       "referrer": "aocr.org",
@@ -2327,44 +2343,44 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 48,
-      "uniques": 40
+      "count": 38,
+      "uniques": 34
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/examples_per_sector.md",
       "title": "/blob/main/data/examples_per_sector.md",
-      "count": 31,
-      "uniques": 30
-    },
-    {
-      "path": "/vishalsachdev/gdpval/blob/main/data/reference_links.csv",
-      "title": "/blob/main/data/reference_links.csv",
-      "count": 28,
-      "uniques": 28
+      "count": 23,
+      "uniques": 23
     },
     {
       "path": "/vishalsachdev/gdpval/tree/main/data",
       "title": "/tree/main/data",
-      "count": 27,
-      "uniques": 27
+      "count": 23,
+      "uniques": 23
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/data/reference_links.csv",
+      "title": "/blob/main/data/reference_links.csv",
+      "count": 20,
+      "uniques": 20
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/tasks_summary.md",
       "title": "/blob/main/data/tasks_summary.md",
-      "count": 18,
-      "uniques": 18
+      "count": 20,
+      "uniques": 20
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",
       "title": "/blob/main/GDPval_extracted.md",
-      "count": 14,
-      "uniques": 14
+      "count": 12,
+      "uniques": 12
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_analysis_overview.md",
       "title": "/blob/main/GDPval_analysis_overview.md",
-      "count": 11,
-      "uniques": 11
+      "count": 10,
+      "uniques": 10
     },
     {
       "path": "/vishalsachdev/gdpval/tree/main/extract",
@@ -2375,8 +2391,8 @@
     {
       "path": "/vishalsachdev/gdpval/tree/main",
       "title": "/tree/main",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/CLAUDE.md",
@@ -2399,6 +2415,12 @@
     {
       "path": "/vishalsachdev/gdpval/blob/main/README.md",
       "title": "/blob/main/README.md",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/data/tasks.parquet",
+      "title": "/blob/main/data/tasks.parquet",
       "count": 4,
       "uniques": 4
     },
@@ -2429,12 +2451,6 @@
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/key_fields.txt",
       "title": "/blob/main/data/key_fields.txt",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/vishalsachdev/gdpval/blob/main/data/tasks.parquet",
-      "title": "/blob/main/data/tasks.parquet",
       "count": 3,
       "uniques": 3
     },

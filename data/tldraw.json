@@ -1,7 +1,7 @@
 {
   "repo": "tldraw",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-24T15:00:12.084099+00:00",
+  "last_updated": "2026-11-26T15:08:18.327549+00:00",
   "stars": 2,
   "forks": 0,
   "description": "",
@@ -1139,6 +1139,14 @@
       "uniques": 0
     },
     "2026-11-23": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-25": {
       "count": 0,
       "uniques": 0
     }
@@ -2279,6 +2287,14 @@
     "2026-11-23": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-24": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-11-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [
@@ -2294,7 +2310,7 @@
     },
     {
       "referrer": "Google",
-      "count": 2,
+      "count": 1,
       "uniques": 1
     },
     {
@@ -2315,16 +2331,16 @@
   ],
   "paths": [
     {
-      "path": "/vishalsachdev/tldraw",
-      "title": "Overview",
-      "count": 6,
-      "uniques": 5
-    },
-    {
       "path": "/vishalsachdev/tldraw/blob/main/articles/tldraw-canvas-skill.md",
       "title": "/blob/main/articles/tldraw-canvas-skill.md",
       "count": 5,
       "uniques": 5
+    },
+    {
+      "path": "/vishalsachdev/tldraw",
+      "title": "Overview",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/tldraw/blob/main/CLAUDE.md",

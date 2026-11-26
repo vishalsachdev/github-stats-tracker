@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-24T15:00:12.084099+00:00",
+  "last_updated": "2026-11-26T15:08:18.327549+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1141,6 +1141,14 @@
     "2026-11-23": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-11-24": {
+      "count": 6,
+      "uniques": 5
+    },
+    "2026-11-25": {
+      "count": 5,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2279,13 +2287,21 @@
     "2026-11-23": {
       "count": 7,
       "uniques": 6
+    },
+    "2026-11-24": {
+      "count": 13,
+      "uniques": 9
+    },
+    "2026-11-25": {
+      "count": 15,
+      "uniques": 10
     }
   },
   "referrers": [
     {
       "referrer": "Google",
       "count": 17,
-      "uniques": 16
+      "uniques": 15
     },
     {
       "referrer": "aocr.org",
@@ -2294,8 +2310,8 @@
     },
     {
       "referrer": "github.com",
-      "count": 4,
-      "uniques": 2
+      "count": 5,
+      "uniques": 3
     },
     {
       "referrer": "skills.sh",
@@ -2372,8 +2388,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 34,
-      "uniques": 31
+      "count": 37,
+      "uniques": 32
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",

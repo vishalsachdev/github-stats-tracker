@@ -1,10 +1,10 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-24T15:00:12.084099+00:00",
+  "last_updated": "2026-11-26T15:08:18.327549+00:00",
   "stars": 0,
   "forks": 0,
-  "description": "Spec for turning NanoClaw into a multi-channel AI academic program coordinator. Spec-only \u2014 fork NanoClaw and feed SPEC.md to your coding agent.",
+  "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
   "views": {
     "2026-04-13": {
       "count": 0,
@@ -904,6 +904,14 @@
     },
     "2026-11-23": {
       "count": 6,
+      "uniques": 1
+    },
+    "2026-11-24": {
+      "count": 6,
+      "uniques": 3
+    },
+    "2026-11-25": {
+      "count": 2,
       "uniques": 1
     }
   },
@@ -1807,13 +1815,21 @@
     "2026-11-23": {
       "count": 62,
       "uniques": 12
+    },
+    "2026-11-24": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-11-25": {
+      "count": 54,
+      "uniques": 23
     }
   },
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 4,
-      "uniques": 3
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "programos.illinihunt.org",
@@ -1830,8 +1846,8 @@
     {
       "path": "/vishalsachdev/programos",
       "title": "Overview",
-      "count": 10,
-      "uniques": 6
+      "count": 14,
+      "uniques": 7
     },
     {
       "path": "/vishalsachdev/programos/blob/main/ARCHITECTURE.md",
@@ -1842,8 +1858,8 @@
     {
       "path": "/vishalsachdev/programos/issues",
       "title": "/issues",
-      "count": 3,
-      "uniques": 2
+      "count": 4,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/programos/blob/86a14f44b2e5fdb7c5ca89f72d5681167064fd8e/docs/illinois/email-quickstart.md",
@@ -1986,6 +2002,18 @@
     {
       "path": "/vishalsachdev/programos/blob/main/docs/framework/README.md",
       "title": "/blob/main/docs/framework/README.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/16362a736dce99be7d3933e16d12397581d775ce/docs/illinois/email-quickstart.md",
+      "title": "/blob/16362a736dce99be7d3933e16d12397581d775ce/docs/illinois/email-quickstart.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/costs.md",
+      "title": "/blob/main/docs/costs.md",
       "count": 1,
       "uniques": 1
     }
