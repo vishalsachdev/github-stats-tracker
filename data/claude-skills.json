@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-26T15:08:18.327549+00:00",
+  "last_updated": "2026-11-27T15:00:09.347698+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1149,6 +1149,10 @@
     "2026-11-25": {
       "count": 5,
       "uniques": 2
+    },
+    "2026-11-26": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2295,13 +2299,17 @@
     "2026-11-25": {
       "count": 15,
       "uniques": 10
+    },
+    "2026-11-26": {
+      "count": 360,
+      "uniques": 19
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 17,
-      "uniques": 15
+      "count": 16,
+      "uniques": 14
     },
     {
       "referrer": "aocr.org",
@@ -2388,8 +2396,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 37,
-      "uniques": 32
+      "count": 34,
+      "uniques": 30
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2466,20 +2474,14 @@
     {
       "path": "/vishalsachdev/claude-skills/tree/main",
       "title": "/tree/main",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/vibe-coder-sdlc",
       "title": "/tree/main/vibe-coder-sdlc",
       "count": 3,
       "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/paper-writing/SKILL.md",
-      "title": "/blob/main/paper-writing/SKILL.md",
-      "count": 3,
-      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/paper-writing",
@@ -2530,12 +2532,6 @@
       "uniques": 1
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/learning-design-review/SKILL.md",
-      "title": "/blob/main/learning-design-review/SKILL.md",
-      "count": 3,
-      "uniques": 3
-    },
-    {
       "path": "/vishalsachdev/claude-skills/blob/main/math-function-plotter-plotly/SKILL.md",
       "title": "/blob/main/math-function-plotter-plotly/SKILL.md",
       "count": 3,
@@ -2546,6 +2542,18 @@
       "title": "/blob/main/map-generator/SKILL.md",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/paper-writing/SKILL.md",
+      "title": "/blob/main/paper-writing/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/learning-design-review/SKILL.md",
+      "title": "/blob/main/learning-design-review/SKILL.md",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chartjs-generator",
