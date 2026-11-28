@@ -1,7 +1,7 @@
 {
   "repo": "eventbrite-mcp",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-27T15:00:09.347698+00:00",
+  "last_updated": "2026-11-28T15:00:09.246030+00:00",
   "stars": 3,
   "forks": 0,
   "description": "",
@@ -1151,6 +1151,10 @@
       "uniques": 1
     },
     "2026-11-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-27": {
       "count": 0,
       "uniques": 0
     }
@@ -2303,6 +2307,10 @@
     "2026-11-26": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-27": {
+      "count": 5,
+      "uniques": 3
     }
   },
   "referrers": [
@@ -2366,8 +2374,8 @@
     {
       "path": "/vishalsachdev/eventbrite-mcp",
       "title": "Overview",
-      "count": 6,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "path": "/vishalsachdev/eventbrite-mcp/pull/2",

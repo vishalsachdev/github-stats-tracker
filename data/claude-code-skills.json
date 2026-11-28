@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-27T15:00:09.347698+00:00",
+  "last_updated": "2026-11-28T15:00:09.246030+00:00",
   "stars": 4,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
@@ -1153,6 +1153,10 @@
     "2026-11-26": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-11-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2303,6 +2307,10 @@
     "2026-11-26": {
       "count": 12,
       "uniques": 11
+    },
+    "2026-11-27": {
+      "count": 15,
+      "uniques": 12
     }
   },
   "referrers": [

@@ -1,7 +1,7 @@
 {
   "repo": "codex-for-business-students",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-27T15:00:09.347698+00:00",
+  "last_updated": "2026-11-28T15:00:09.246030+00:00",
   "stars": 2,
   "forks": 0,
   "description": "Learn Codex in Codex - Built for MBAs, Undergrad Biz Majors, PMs, Analysts & Aspiring Founders",
@@ -1069,6 +1069,10 @@
     "2026-11-26": {
       "count": 4,
       "uniques": 3
+    },
+    "2026-11-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2135,6 +2139,10 @@
     "2026-11-26": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-11-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [
@@ -2203,8 +2211,8 @@
     {
       "path": "/vishalsachdev/codex-for-business-students",
       "title": "Overview",
-      "count": 10,
-      "uniques": 9
+      "count": 8,
+      "uniques": 7
     },
     {
       "path": "/vishalsachdev/codex-for-business-students/tree/main/articles",

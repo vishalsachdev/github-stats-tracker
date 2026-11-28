@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-27T15:00:09.347698+00:00",
+  "last_updated": "2026-11-28T15:00:09.246030+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1153,6 +1153,10 @@
     "2026-11-26": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-11-27": {
+      "count": 11,
+      "uniques": 7
     }
   },
   "clones": {
@@ -2303,13 +2307,17 @@
     "2026-11-26": {
       "count": 360,
       "uniques": 19
+    },
+    "2026-11-27": {
+      "count": 83,
+      "uniques": 12
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 16,
-      "uniques": 14
+      "count": 18,
+      "uniques": 15
     },
     {
       "referrer": "aocr.org",
@@ -2396,8 +2404,14 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 34,
-      "uniques": 30
+      "count": 37,
+      "uniques": 31
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
+      "title": "/blob/main/mermaid-generator/SKILL.md",
+      "count": 10,
+      "uniques": 10
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2444,12 +2458,6 @@
     {
       "path": "/vishalsachdev/claude-skills/tree/main/microsim-screen-capture",
       "title": "/tree/main/microsim-screen-capture",
-      "count": 6,
-      "uniques": 6
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
-      "title": "/blob/main/mermaid-generator/SKILL.md",
       "count": 6,
       "uniques": 6
     },
