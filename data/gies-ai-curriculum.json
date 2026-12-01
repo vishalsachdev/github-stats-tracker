@@ -1,7 +1,7 @@
 {
   "repo": "gies-ai-curriculum",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-28T15:00:09.246030+00:00",
+  "last_updated": "2026-12-01T15:00:12.221066+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Gies College of Business AI Curriculum Integration - Leadership Documentation",
@@ -1155,6 +1155,18 @@
       "uniques": 0
     },
     "2026-11-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-28": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-30": {
       "count": 0,
       "uniques": 0
     }
@@ -2311,6 +2323,18 @@
     "2026-11-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-28": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-11-29": {
+      "count": 5,
+      "uniques": 5
+    },
+    "2026-11-30": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "referrers": [

@@ -1,7 +1,7 @@
 {
   "repo": "AgentLab",
   "owner": "vishalsachdev",
-  "last_updated": "2026-11-28T15:00:09.246030+00:00",
+  "last_updated": "2026-12-01T15:00:12.221066+00:00",
   "stars": 8,
   "forks": 0,
   "description": "AgentLab - Pioneering Multi-Agent AI for Education. Student-led research at Gies College of Business exploring how intelligent agent teams can transform learning experiences.",
@@ -1157,6 +1157,18 @@
     "2026-11-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-28": {
+      "count": 6,
+      "uniques": 2
+    },
+    "2026-11-29": {
+      "count": 4,
+      "uniques": 1
+    },
+    "2026-11-30": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2311,13 +2323,25 @@
     "2026-11-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-11-28": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-30": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
+      "count": 4,
+      "uniques": 2
     },
     {
       "referrer": "Google",
@@ -2334,8 +2358,8 @@
     {
       "path": "/vishalsachdev/AgentLab",
       "title": "Overview",
-      "count": 2,
-      "uniques": 2
+      "count": 6,
+      "uniques": 4
     },
     {
       "path": "/vishalsachdev/AgentLab/blob/main/CLAUDE.md",
@@ -2430,6 +2454,42 @@
     {
       "path": "/vishalsachdev/AgentLab/blob/main/CNAME",
       "title": "/blob/main/CNAME",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab/blob/main/skills-sh.html",
+      "title": "/blob/main/skills-sh.html",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab/blob/main/venturebot.html",
+      "title": "/blob/main/venturebot.html",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab/blob/4e3c48e265d42f113faf0b83e916af168a80c7d9/.gitignore",
+      "title": "/blob/4e3c48e265d42f113faf0b83e916af168a80c7d9/.gitignore",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab/blob/4e3c48e265d42f113faf0b83e916af168a80c7d9/anidoodle-studio.html",
+      "title": "/blob/4e3c48e265d42f113faf0b83e916af168a80c7d9/anidoodle-studio.html",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab/tree/4e3c48e265d42f113faf0b83e916af168a80c7d9/news-posts",
+      "title": "/tree/4e3c48e265d42f113faf0b83e916af168a80c7d9/news-posts",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab/blob/main/programos.html",
+      "title": "/blob/main/programos.html",
       "count": 1,
       "uniques": 1
     }
