@@ -1,7 +1,7 @@
 {
   "repo": "claude-mental-models",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-01T15:00:12.221066+00:00",
+  "last_updated": "2026-12-02T15:00:12.268757+00:00",
   "stars": 0,
   "forks": 0,
   "description": "How Claude Code's evolving surface guides users to build new mental models: a triangulated, persona-aware analysis of 17 months of releases (Apr 2025\u2013Aug 2026), refreshed incrementally. Live notebook: https://vishalsachdev.github.io/claude-mental-models/",
@@ -805,6 +805,10 @@
     "2026-11-30": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-01": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -1606,6 +1610,10 @@
     },
     "2026-11-30": {
       "count": 3,
+      "uniques": 3
+    },
+    "2026-12-01": {
+      "count": 5,
       "uniques": 3
     }
   },
