@@ -1,7 +1,7 @@
 {
   "repo": "makerlab",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-02T15:00:12.268757+00:00",
+  "last_updated": "2026-12-03T15:00:11.087843+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Makerlab website ",
@@ -1173,6 +1173,10 @@
     "2026-12-01": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2343,6 +2347,10 @@
     "2026-12-01": {
       "count": 55,
       "uniques": 22
+    },
+    "2026-12-02": {
+      "count": 12,
+      "uniques": 8
     }
   },
   "referrers": [
@@ -2377,8 +2385,8 @@
     {
       "path": "/vishalsachdev/makerlab",
       "title": "Overview",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/makerlab/pulls",
@@ -2545,6 +2553,18 @@
     {
       "path": "/vishalsachdev/makerlab/blob/main/docs/integration/BRAND_TOOLKIT_INTEGRATION.md",
       "title": "/blob/main/docs/integration/BRAND_TOOLKIT_INTEGRATION.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/makerlab/actions/workflows/static.yml",
+      "title": "/actions/workflows/static.yml",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/makerlab/pull/48",
+      "title": "/pull/48",
       "count": 1,
       "uniques": 1
     }

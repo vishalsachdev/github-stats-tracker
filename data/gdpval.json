@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-02T15:00:12.268757+00:00",
+  "last_updated": "2026-12-03T15:00:11.087843+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1173,6 +1173,10 @@
     "2026-12-01": {
       "count": 3,
       "uniques": 2
+    },
+    "2026-12-02": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2343,6 +2347,10 @@
     "2026-12-01": {
       "count": 8,
       "uniques": 8
+    },
+    "2026-12-02": {
+      "count": 5,
+      "uniques": 4
     }
   },
   "referrers": [
@@ -2391,14 +2399,14 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 37,
-      "uniques": 32
+      "count": 34,
+      "uniques": 29
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",
       "title": "/blob/main/GDPval_extracted.md",
-      "count": 12,
-      "uniques": 12
+      "count": 11,
+      "uniques": 11
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_analysis_overview.md",
@@ -2409,26 +2417,26 @@
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/examples_per_sector.md",
       "title": "/blob/main/data/examples_per_sector.md",
-      "count": 9,
-      "uniques": 9
-    },
-    {
-      "path": "/vishalsachdev/gdpval/tree/main/data",
-      "title": "/tree/main/data",
       "count": 8,
       "uniques": 8
     },
     {
-      "path": "/vishalsachdev/gdpval/blob/main/data/tasks_summary.md",
-      "title": "/blob/main/data/tasks_summary.md",
-      "count": 6,
-      "uniques": 6
+      "path": "/vishalsachdev/gdpval/tree/main/data",
+      "title": "/tree/main/data",
+      "count": 7,
+      "uniques": 7
     },
     {
       "path": "/vishalsachdev/gdpval/tree/main",
       "title": "/tree/main",
       "count": 6,
       "uniques": 3
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/data/tasks_summary.md",
+      "title": "/blob/main/data/tasks_summary.md",
+      "count": 5,
+      "uniques": 5
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/reference_links.csv",

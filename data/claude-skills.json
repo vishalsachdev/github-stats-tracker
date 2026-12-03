@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-02T15:00:12.268757+00:00",
+  "last_updated": "2026-12-03T15:00:11.087843+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1173,6 +1173,10 @@
     "2026-12-01": {
       "count": 7,
       "uniques": 4
+    },
+    "2026-12-02": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2343,6 +2347,10 @@
     "2026-12-01": {
       "count": 18,
       "uniques": 14
+    },
+    "2026-12-02": {
+      "count": 24,
+      "uniques": 11
     }
   },
   "referrers": [
@@ -2353,8 +2361,8 @@
     },
     {
       "referrer": "Google",
-      "count": 12,
-      "uniques": 9
+      "count": 9,
+      "uniques": 7
     },
     {
       "referrer": "skills.sh",
@@ -2365,11 +2373,6 @@
       "referrer": "Bing",
       "count": 4,
       "uniques": 3
-    },
-    {
-      "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
     },
     {
       "referrer": "chatgpt.com",
@@ -2389,6 +2392,11 @@
     {
       "referrer": "lobehub.com",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "referrer": "github.com",
+      "count": 1,
       "uniques": 1
     },
     {
@@ -2441,8 +2449,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 31,
-      "uniques": 24
+      "count": 25,
+      "uniques": 19
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -3257,6 +3265,12 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/1ab9e614816a110977f98b85ee143510d72a88ab/concept-classifier/SKILL.md",
       "title": "/blob/1ab9e614816a110977f98b85ee143510d72a88ab/concept-classifier/SKILL.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/1ab9e614816a110977f98b85ee143510d72a88ab/diagram-reports-generator/SKILL.md",
+      "title": "/blob/1ab9e614816a110977f98b85ee143510d72a88ab/diagram-reports-generator/SKILL.md",
       "count": 1,
       "uniques": 1
     }

@@ -1,8 +1,8 @@
 {
   "repo": "canvas-mcp",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-02T15:00:12.268757+00:00",
-  "stars": 344,
+  "last_updated": "2026-12-03T15:00:11.087843+00:00",
+  "stars": 345,
   "forks": 116,
   "description": "Canvas LMS MCP server \u2014 up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.",
   "views": {
@@ -1173,6 +1173,10 @@
     "2026-12-01": {
       "count": 97,
       "uniques": 56
+    },
+    "2026-12-02": {
+      "count": 118,
+      "uniques": 63
     }
   },
   "clones": {
@@ -2343,13 +2347,17 @@
     "2026-12-01": {
       "count": 105,
       "uniques": 61
+    },
+    "2026-12-02": {
+      "count": 119,
+      "uniques": 59
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 390,
-      "uniques": 294
+      "count": 386,
+      "uniques": 291
     },
     {
       "referrer": "aocr.org",
@@ -2358,8 +2366,8 @@
     },
     {
       "referrer": "github.com",
-      "count": 136,
-      "uniques": 97
+      "count": 131,
+      "uniques": 96
     },
     {
       "referrer": "pypi.org",
@@ -2368,33 +2376,23 @@
     },
     {
       "referrer": "Bing",
-      "count": 21,
-      "uniques": 16
+      "count": 23,
+      "uniques": 19
     },
     {
       "referrer": "canvas-mcp.illinihunt.org",
-      "count": 21,
-      "uniques": 17
-    },
-    {
-      "referrer": "reddit.com",
-      "count": 20,
-      "uniques": 16
+      "count": 23,
+      "uniques": 18
     },
     {
       "referrer": "search.brave.com",
-      "count": 18,
+      "count": 20,
+      "uniques": 15
+    },
+    {
+      "referrer": "reddit.com",
+      "count": 17,
       "uniques": 14
-    },
-    {
-      "referrer": "linkedin.com",
-      "count": 11,
-      "uniques": 11
-    },
-    {
-      "referrer": "DuckDuckGo",
-      "count": 11,
-      "uniques": 10
     },
     {
       "referrer": "creati.ai",
@@ -2420,6 +2418,11 @@
       "referrer": "ecosia.org",
       "count": 6,
       "uniques": 1
+    },
+    {
+      "referrer": "linkedin.com",
+      "count": 5,
+      "uniques": 5
     },
     {
       "referrer": "com.reddit.frontpage",
@@ -2475,6 +2478,11 @@
       "referrer": "mcpworld.com",
       "count": 4,
       "uniques": 1
+    },
+    {
+      "referrer": "DuckDuckGo",
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "perplexity.ai",
@@ -2541,14 +2549,14 @@
     {
       "path": "/vishalsachdev/canvas-mcp",
       "title": "Overview",
-      "count": 891,
-      "uniques": 616
+      "count": 887,
+      "uniques": 608
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.19.0",
       "title": "/releases/tag/v1.19.0",
-      "count": 88,
-      "uniques": 60
+      "count": 100,
+      "uniques": 68
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.12.0",
@@ -2559,20 +2567,20 @@
     {
       "path": "/vishalsachdev/canvas-mcp/pulls",
       "title": "/pulls",
-      "count": 33,
-      "uniques": 19
-    },
-    {
-      "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.18.0",
-      "title": "/releases/tag/v1.18.0",
-      "count": 31,
-      "uniques": 25
+      "count": 32,
+      "uniques": 17
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.16.0",
       "title": "/releases/tag/v1.16.0",
       "count": 27,
       "uniques": 24
+    },
+    {
+      "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.18.0",
+      "title": "/releases/tag/v1.18.0",
+      "count": 26,
+      "uniques": 21
     },
     {
       "path": "/vishalsachdev/canvas-mcp/issues/170",
@@ -2613,7 +2621,7 @@
     {
       "path": "/vishalsachdev/canvas-mcp/tree/main/skills",
       "title": "/tree/main/skills",
-      "count": 20,
+      "count": 21,
       "uniques": 14
     },
     {
@@ -2621,12 +2629,6 @@
       "title": "/issues/275",
       "count": 20,
       "uniques": 6
-    },
-    {
-      "path": "/vishalsachdev/canvas-mcp/tree/main/.claude",
-      "title": "/tree/main/.claude",
-      "count": 19,
-      "uniques": 14
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.17.0",
@@ -2675,12 +2677,6 @@
       "title": "/blob/main/tools/README.md",
       "count": 17,
       "uniques": 13
-    },
-    {
-      "path": "/vishalsachdev/canvas-mcp/tree/main",
-      "title": "/tree/main",
-      "count": 17,
-      "uniques": 14
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.16.1",
@@ -2749,6 +2745,18 @@
       "uniques": 7
     },
     {
+      "path": "/vishalsachdev/canvas-mcp/tree/main/.claude",
+      "title": "/tree/main/.claude",
+      "count": 14,
+      "uniques": 11
+    },
+    {
+      "path": "/vishalsachdev/canvas-mcp/tree/main",
+      "title": "/tree/main",
+      "count": 14,
+      "uniques": 13
+    },
+    {
       "path": "/vishalsachdev/canvas-mcp/commits",
       "title": "/commits",
       "count": 14,
@@ -2759,12 +2767,6 @@
       "title": "/blob/main/docs/STUDENT_GUIDE.md",
       "count": 14,
       "uniques": 10
-    },
-    {
-      "path": "/vishalsachdev/canvas-mcp/issues",
-      "title": "/issues",
-      "count": 13,
-      "uniques": 11
     },
     {
       "path": "/vishalsachdev/canvas-mcp/pull/99",
@@ -2785,6 +2787,12 @@
       "uniques": 13
     },
     {
+      "path": "/vishalsachdev/canvas-mcp/issues",
+      "title": "/issues",
+      "count": 12,
+      "uniques": 10
+    },
+    {
       "path": "/vishalsachdev/canvas-mcp/graphs/contributors",
       "title": "/graphs/contributors",
       "count": 12,
@@ -2795,6 +2803,12 @@
       "title": "/issues/142",
       "count": 12,
       "uniques": 8
+    },
+    {
+      "path": "/vishalsachdev/canvas-mcp/blob/v1.19.0/README.md",
+      "title": "/blob/v1.19.0/README.md",
+      "count": 12,
+      "uniques": 10
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.13.0",

@@ -1,7 +1,7 @@
 {
   "repo": "inquiring-agents",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-02T15:00:12.268757+00:00",
+  "last_updated": "2026-12-03T15:00:11.087843+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Multi-Agent Delphi Debate on AI Ethics \u2014 Churchman's Five Inquiring Systems as interactive Cloudflare Worker",
@@ -1087,6 +1087,10 @@
       "uniques": 0
     },
     "2026-12-01": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-02": {
       "count": 0,
       "uniques": 0
     }
@@ -2175,6 +2179,10 @@
     "2026-12-01": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-02": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [

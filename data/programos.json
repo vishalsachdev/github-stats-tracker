@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-02T15:00:12.268757+00:00",
+  "last_updated": "2026-12-03T15:00:11.087843+00:00",
   "stars": 0,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -937,6 +937,10 @@
     "2026-12-01": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-02": {
+      "count": 13,
+      "uniques": 5
     }
   },
   "clones": {
@@ -1871,6 +1875,10 @@
     "2026-12-01": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-12-02": {
+      "count": 55,
+      "uniques": 25
     }
   },
   "referrers": [
@@ -1881,7 +1889,7 @@
     },
     {
       "referrer": "programos.illinihunt.org",
-      "count": 2,
+      "count": 7,
       "uniques": 2
     },
     {
@@ -1894,8 +1902,14 @@
     {
       "path": "/vishalsachdev/programos",
       "title": "Overview",
-      "count": 14,
+      "count": 16,
       "uniques": 9
+    },
+    {
+      "path": "/vishalsachdev/programos/issues",
+      "title": "/issues",
+      "count": 6,
+      "uniques": 4
     },
     {
       "path": "/vishalsachdev/programos/blob/main/ARCHITECTURE.md",
@@ -1904,15 +1918,15 @@
       "uniques": 1
     },
     {
-      "path": "/vishalsachdev/programos/issues",
-      "title": "/issues",
-      "count": 4,
-      "uniques": 3
-    },
-    {
       "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
       "title": "/blob/main/docs/12-governance.md",
-      "count": 2,
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/start-here.md",
+      "title": "/blob/main/docs/start-here.md",
+      "count": 3,
       "uniques": 2
     },
     {
@@ -1934,10 +1948,10 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/programos/blob/main/docs/start-here.md",
-      "title": "/blob/main/docs/start-here.md",
+      "path": "/vishalsachdev/programos/blob/main/docs/illinois/README.md",
+      "title": "/blob/main/docs/illinois/README.md",
       "count": 2,
-      "uniques": 2
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/programos/blob/main/SPEC.md",
