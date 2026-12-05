@@ -1,8 +1,8 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-03T15:00:11.087843+00:00",
-  "stars": 0,
+  "last_updated": "2026-12-05T15:01:41.106663+00:00",
+  "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
   "views": {
@@ -941,6 +941,14 @@
     "2026-12-02": {
       "count": 13,
       "uniques": 5
+    },
+    "2026-12-03": {
+      "count": 4,
+      "uniques": 4
+    },
+    "2026-12-04": {
+      "count": 4,
+      "uniques": 2
     }
   },
   "clones": {
@@ -1879,18 +1887,26 @@
     "2026-12-02": {
       "count": 55,
       "uniques": 25
+    },
+    "2026-12-03": {
+      "count": 10,
+      "uniques": 6
+    },
+    "2026-12-04": {
+      "count": 58,
+      "uniques": 31
     }
   },
   "referrers": [
     {
-      "referrer": "github.com",
-      "count": 7,
-      "uniques": 6
+      "referrer": "programos.illinihunt.org",
+      "count": 8,
+      "uniques": 2
     },
     {
-      "referrer": "programos.illinihunt.org",
-      "count": 7,
-      "uniques": 2
+      "referrer": "github.com",
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "agentlab.illinihunt.org",
@@ -1902,20 +1918,20 @@
     {
       "path": "/vishalsachdev/programos",
       "title": "Overview",
-      "count": 16,
+      "count": 14,
       "uniques": 9
-    },
-    {
-      "path": "/vishalsachdev/programos/issues",
-      "title": "/issues",
-      "count": 6,
-      "uniques": 4
     },
     {
       "path": "/vishalsachdev/programos/blob/main/ARCHITECTURE.md",
       "title": "/blob/main/ARCHITECTURE.md",
       "count": 5,
       "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/issues",
+      "title": "/issues",
+      "count": 4,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
@@ -1952,6 +1968,12 @@
       "title": "/blob/main/docs/illinois/README.md",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/pull/96",
+      "title": "/pull/96",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/programos/blob/main/SPEC.md",
@@ -2082,6 +2104,12 @@
     {
       "path": "/vishalsachdev/programos/blob/16362a736dce99be7d3933e16d12397581d775ce/docs/illinois/email-quickstart.md",
       "title": "/blob/16362a736dce99be7d3933e16d12397581d775ce/docs/illinois/email-quickstart.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/fbae1cd53891c2f6bedc82bad1f56a15d69fd880/docs/illinois/email-quickstart.md",
+      "title": "/blob/fbae1cd53891c2f6bedc82bad1f56a15d69fd880/docs/illinois/email-quickstart.md",
       "count": 1,
       "uniques": 1
     }

@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-03T15:00:11.087843+00:00",
+  "last_updated": "2026-12-05T15:01:41.106663+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1177,6 +1177,14 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 15,
+      "uniques": 8
+    },
+    "2026-12-04": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2351,6 +2359,14 @@
     "2026-12-02": {
       "count": 24,
       "uniques": 11
+    },
+    "2026-12-03": {
+      "count": 32,
+      "uniques": 19
+    },
+    "2026-12-04": {
+      "count": 16,
+      "uniques": 13
     }
   },
   "referrers": [
@@ -2361,18 +2377,18 @@
     },
     {
       "referrer": "Google",
-      "count": 9,
-      "uniques": 7
+      "count": 10,
+      "uniques": 8
+    },
+    {
+      "referrer": "Bing",
+      "count": 5,
+      "uniques": 4
     },
     {
       "referrer": "skills.sh",
       "count": 4,
       "uniques": 1
-    },
-    {
-      "referrer": "Bing",
-      "count": 4,
-      "uniques": 3
     },
     {
       "referrer": "chatgpt.com",
@@ -2449,8 +2465,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 25,
-      "uniques": 19
+      "count": 28,
+      "uniques": 21
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2495,14 +2511,14 @@
       "uniques": 7
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
-      "title": "/blob/main/mermaid-generator/SKILL.md",
+      "path": "/vishalsachdev/claude-skills/tree/main/microsim-screen-capture",
+      "title": "/tree/main/microsim-screen-capture",
       "count": 6,
       "uniques": 6
     },
     {
-      "path": "/vishalsachdev/claude-skills/tree/main/microsim-screen-capture",
-      "title": "/tree/main/microsim-screen-capture",
+      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
+      "title": "/blob/main/mermaid-generator/SKILL.md",
       "count": 6,
       "uniques": 6
     },
@@ -2561,12 +2577,6 @@
       "uniques": 3
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/README.md",
-      "title": "/blob/main/README.md",
-      "count": 3,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/claude-skills/tree/main/learning-design-review",
       "title": "/tree/main/learning-design-review",
       "count": 3,
@@ -2588,6 +2598,12 @@
       "path": "/vishalsachdev/claude-skills/tree/main/readme-generator",
       "title": "/tree/main/readme-generator",
       "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 2,
       "uniques": 2
     },
     {
@@ -2777,6 +2793,18 @@
       "uniques": 1
     },
     {
+      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
+      "title": "/blob/main/timeline-generator/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/SKILL.md",
+      "title": "/blob/main/install-skill-tracker/SKILL.md",
+      "count": 2,
+      "uniques": 1
+    },
+    {
       "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/assets/settings.json",
       "title": "/blob/main/install-skill-tracker/assets/settings.json",
       "count": 1,
@@ -2785,12 +2813,6 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/chartjs-generator/SKILL.md",
       "title": "/blob/main/chartjs-generator/SKILL.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
-      "title": "/blob/main/timeline-generator/SKILL.md",
       "count": 1,
       "uniques": 1
     },
@@ -2899,12 +2921,6 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/ai-model-cascade/SKILL.md",
       "title": "claude-skills/ai-model-cascade at main \u00b7 vishalsachdev/claude-skills",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/SKILL.md",
-      "title": "/blob/main/install-skill-tracker/SKILL.md",
       "count": 1,
       "uniques": 1
     },

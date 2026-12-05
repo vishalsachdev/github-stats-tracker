@@ -1,7 +1,7 @@
 {
   "repo": "waymo-investment-calculator",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-03T15:00:11.087843+00:00",
+  "last_updated": "2026-12-05T15:01:41.106663+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Interactive financial calculator for analyzing Waymo robotaxi investments with advanced metrics (NPV, IRR)",
@@ -1171,6 +1171,14 @@
       "uniques": 0
     },
     "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-04": {
       "count": 0,
       "uniques": 0
     }
@@ -2343,6 +2351,14 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-04": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "referrers": [
@@ -2380,6 +2396,12 @@
     {
       "path": "/vishalsachdev/waymo-investment-calculator/blob/main/waymo-calculator-assumptions.md",
       "title": "/blob/main/waymo-calculator-assumptions.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/waymo-investment-calculator/pulls",
+      "title": "/pulls",
       "count": 1,
       "uniques": 1
     }
