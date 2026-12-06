@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-05T15:01:41.106663+00:00",
+  "last_updated": "2026-12-06T15:00:07.152377+00:00",
   "stars": 4,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
@@ -1183,6 +1183,10 @@
       "uniques": 0
     },
     "2026-12-04": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-05": {
       "count": 2,
       "uniques": 2
     }
@@ -2367,6 +2371,10 @@
     "2026-12-04": {
       "count": 11,
       "uniques": 9
+    },
+    "2026-12-05": {
+      "count": 14,
+      "uniques": 10
     }
   },
   "referrers": [
@@ -2899,6 +2907,18 @@
     {
       "path": "/vishalsachdev/claude-code-skills/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/paper-writing/references/STYLE.md",
       "title": "/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/paper-writing/references/STYLE.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/da39a839f7f04439af83f621b4ae16cb~tplv-a9rns2rl98-image.image",
+      "title": "/da39a839f7f04439af83f621b4ae16cb~tplv-a9rns2rl98-image.image",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/f5aebff1124041198148a98f7f9f9c0f~tplv-a9rns2rl98-image.image",
+      "title": "/f5aebff1124041198148a98f7f9f9c0f~tplv-a9rns2rl98-image.image",
       "count": 1,
       "uniques": 1
     }
