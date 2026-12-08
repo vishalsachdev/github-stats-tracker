@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-07T15:00:09.374797+00:00",
+  "last_updated": "2026-12-08T15:00:06.759049+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1193,6 +1193,10 @@
     "2026-12-06": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-07": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2383,6 +2387,10 @@
     "2026-12-06": {
       "count": 19,
       "uniques": 16
+    },
+    "2026-12-07": {
+      "count": 11,
+      "uniques": 8
     }
   },
   "referrers": [
@@ -2393,8 +2401,8 @@
     },
     {
       "referrer": "Google",
-      "count": 9,
-      "uniques": 7
+      "count": 8,
+      "uniques": 6
     },
     {
       "referrer": "Bing",
@@ -2481,8 +2489,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 24,
-      "uniques": 19
+      "count": 23,
+      "uniques": 18
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2535,8 +2543,8 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
       "title": "/blob/main/mermaid-generator/SKILL.md",
-      "count": 6,
-      "uniques": 6
+      "count": 5,
+      "uniques": 5
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/linkedin-announcement-generator",
@@ -2599,12 +2607,6 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/claude-skills/actions/runs/41339013713/job/124944837138",
-      "title": "/actions/runs/41339013713/job/124944837138",
-      "count": 3,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/claude-skills/blob/main/math-function-plotter-plotly/SKILL.md",
       "title": "/blob/main/math-function-plotter-plotly/SKILL.md",
       "count": 3,
@@ -2614,6 +2616,12 @@
       "path": "/vishalsachdev/claude-skills/tree/main/readme-generator",
       "title": "/tree/main/readme-generator",
       "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/actions/runs/41339013713/job/124944837138",
+      "title": "/actions/runs/41339013713/job/124944837138",
+      "count": 2,
       "uniques": 2
     },
     {

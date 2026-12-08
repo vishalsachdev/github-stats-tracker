@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-07T15:00:09.374797+00:00",
+  "last_updated": "2026-12-08T15:00:06.759049+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1193,6 +1193,10 @@
     "2026-12-06": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-07": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2383,13 +2387,17 @@
     "2026-12-06": {
       "count": 17,
       "uniques": 6
+    },
+    "2026-12-07": {
+      "count": 22,
+      "uniques": 6
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 24,
-      "uniques": 16
+      "count": 22,
+      "uniques": 14
     },
     {
       "referrer": "aocr.org",
@@ -2431,8 +2439,8 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 31,
-      "uniques": 25
+      "count": 29,
+      "uniques": 23
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",

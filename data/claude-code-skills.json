@@ -1,8 +1,8 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-07T15:00:09.374797+00:00",
-  "stars": 4,
+  "last_updated": "2026-12-08T15:00:06.759049+00:00",
+  "stars": 3,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
   "views": {
@@ -1193,6 +1193,10 @@
     "2026-12-06": {
       "count": 9,
       "uniques": 3
+    },
+    "2026-12-07": {
+      "count": 4,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2383,6 +2387,10 @@
     "2026-12-06": {
       "count": 11,
       "uniques": 8
+    },
+    "2026-12-07": {
+      "count": 27,
+      "uniques": 15
     }
   },
   "referrers": [
@@ -2563,6 +2571,12 @@
       "title": "/issues",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/commit/ec41a824a2f4d8d55cbaf74233e3d5f717338fb7",
+      "title": "/commit/ec41a824a2f4d8d55cbaf74233e3d5f717338fb7",
+      "count": 2,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-code-skills/blob/542096af468d1bc1099b41995e77c5538e0f6f56/skills/paper-writing/SKILL.md",

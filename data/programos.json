@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-07T15:00:09.374797+00:00",
+  "last_updated": "2026-12-08T15:00:06.759049+00:00",
   "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -955,6 +955,10 @@
       "uniques": 1
     },
     "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
       "count": 0,
       "uniques": 0
     }
@@ -1911,12 +1915,16 @@
     "2026-12-06": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-07": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "referrers": [
     {
       "referrer": "programos.illinihunt.org",
-      "count": 8,
+      "count": 7,
       "uniques": 2
     },
     {
@@ -1950,15 +1958,15 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
-      "title": "/blob/main/docs/12-governance.md",
+      "path": "/vishalsachdev/programos/blob/main/docs/start-here.md",
+      "title": "/blob/main/docs/start-here.md",
       "count": 3,
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/programos/blob/main/docs/start-here.md",
-      "title": "/blob/main/docs/start-here.md",
-      "count": 3,
+      "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
+      "title": "/blob/main/docs/12-governance.md",
+      "count": 2,
       "uniques": 2
     },
     {
