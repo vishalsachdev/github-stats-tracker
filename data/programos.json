@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-08T15:00:06.759049+00:00",
+  "last_updated": "2026-12-14T15:00:07.752354+00:00",
   "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -959,6 +959,30 @@
       "uniques": 0
     },
     "2026-12-07": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
@@ -1919,6 +1943,30 @@
     "2026-12-07": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-12-08": {
+      "count": 5,
+      "uniques": 2
+    },
+    "2026-12-09": {
+      "count": 4,
+      "uniques": 2
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 6,
+      "uniques": 6
+    },
+    "2026-12-12": {
+      "count": 360,
+      "uniques": 120
+    },
+    "2026-12-13": {
+      "count": 150,
+      "uniques": 41
     }
   },
   "referrers": [
@@ -1929,8 +1977,8 @@
     },
     {
       "referrer": "github.com",
-      "count": 3,
-      "uniques": 3
+      "count": 4,
+      "uniques": 2
     },
     {
       "referrer": "agentlab.illinihunt.org",
@@ -1942,8 +1990,8 @@
     {
       "path": "/vishalsachdev/programos",
       "title": "Overview",
-      "count": 13,
-      "uniques": 8
+      "count": 9,
+      "uniques": 6
     },
     {
       "path": "/vishalsachdev/programos/blob/main/ARCHITECTURE.md",
@@ -1954,19 +2002,7 @@
     {
       "path": "/vishalsachdev/programos/issues",
       "title": "/issues",
-      "count": 5,
-      "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/programos/blob/main/docs/start-here.md",
-      "title": "/blob/main/docs/start-here.md",
-      "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
-      "title": "/blob/main/docs/12-governance.md",
-      "count": 2,
+      "count": 4,
       "uniques": 2
     },
     {
@@ -1998,6 +2034,24 @@
       "title": "/pull/96",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/3d40c5afe0a9cf9bf111c397efd84232d1eb5b27/docs/illinois/email-quickstart.md",
+      "title": "/blob/3d40c5afe0a9cf9bf111c397efd84232d1eb5b27/docs/illinois/email-quickstart.md",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/start-here.md",
+      "title": "/blob/main/docs/start-here.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/12-governance.md",
+      "title": "/blob/main/docs/12-governance.md",
+      "count": 1,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/programos/blob/main/SPEC.md",
@@ -2140,6 +2194,18 @@
     {
       "path": "/vishalsachdev/programos/blob/main/docs/data-handling.md",
       "title": "/blob/main/docs/data-handling.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/blob/main/docs/review-personas/agent-safety.md",
+      "title": "/blob/main/docs/review-personas/agent-safety.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/branches",
+      "title": "/branches",
       "count": 1,
       "uniques": 1
     }

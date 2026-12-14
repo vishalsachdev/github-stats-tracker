@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-08T15:00:06.759049+00:00",
+  "last_updated": "2026-12-14T15:00:07.752354+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1197,6 +1197,30 @@
     "2026-12-07": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-08": {
+      "count": 5,
+      "uniques": 4
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 4,
+      "uniques": 3
+    },
+    "2026-12-11": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-12": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-12-13": {
+      "count": 5,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2391,6 +2415,30 @@
     "2026-12-07": {
       "count": 11,
       "uniques": 8
+    },
+    "2026-12-08": {
+      "count": 26,
+      "uniques": 14
+    },
+    "2026-12-09": {
+      "count": 11,
+      "uniques": 10
+    },
+    "2026-12-10": {
+      "count": 16,
+      "uniques": 11
+    },
+    "2026-12-11": {
+      "count": 18,
+      "uniques": 10
+    },
+    "2026-12-12": {
+      "count": 22,
+      "uniques": 16
+    },
+    "2026-12-13": {
+      "count": 11,
+      "uniques": 11
     }
   },
   "referrers": [
@@ -2400,14 +2448,14 @@
       "uniques": 14
     },
     {
-      "referrer": "Google",
-      "count": 8,
-      "uniques": 6
+      "referrer": "Bing",
+      "count": 5,
+      "uniques": 4
     },
     {
-      "referrer": "Bing",
-      "count": 6,
-      "uniques": 5
+      "referrer": "Google",
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "skills.sh",
@@ -2489,8 +2537,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 23,
-      "uniques": 18
+      "count": 16,
+      "uniques": 14
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2541,12 +2589,6 @@
       "uniques": 6
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
-      "title": "/blob/main/mermaid-generator/SKILL.md",
-      "count": 5,
-      "uniques": 5
-    },
-    {
       "path": "/vishalsachdev/claude-skills/tree/main/linkedin-announcement-generator",
       "title": "/tree/main/linkedin-announcement-generator",
       "count": 5,
@@ -2580,7 +2622,7 @@
       "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
       "title": "/tree/main/quiz-generator",
       "count": 3,
-      "uniques": 1
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/remotion-best-practices/rules/can-decode.md",
@@ -2613,10 +2655,22 @@
       "uniques": 2
     },
     {
+      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
+      "title": "/blob/main/timeline-generator/SKILL.md",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
+      "title": "/blob/main/mermaid-generator/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
       "path": "/vishalsachdev/claude-skills/tree/main/readme-generator",
       "title": "/tree/main/readme-generator",
-      "count": 3,
-      "uniques": 2
+      "count": 2,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-skills/actions/runs/41339013713/job/124944837138",
@@ -2815,12 +2869,6 @@
       "title": "/tree/eb0c64195d2a7b4b9a02cb7b87a0e9e733efa0a9/paper-writing/assets",
       "count": 2,
       "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
-      "title": "/blob/main/timeline-generator/SKILL.md",
-      "count": 2,
-      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/SKILL.md",
@@ -3311,6 +3359,24 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/1ab9e614816a110977f98b85ee143510d72a88ab/diagram-reports-generator/SKILL.md",
       "title": "/blob/1ab9e614816a110977f98b85ee143510d72a88ab/diagram-reports-generator/SKILL.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/184928098a114603b562a402fe71f0e8~tplv-a9rns2rl98-image.image",
+      "title": "rtask/184928098a114603b562a402fe71f0e8~tplv-a9rns2rl98-image.image",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/3670e16f9a704b1aa671ae34d50b3ef4~tplv-a9rns2rl98-image.image",
+      "title": "rtask/3670e16f9a704b1aa671ae34d50b3ef4~tplv-a9rns2rl98-image.image",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/64c1e7c34d5e480e95844470357212a0~tplv-a9rns2rl98-image.image",
+      "title": "rtask/64c1e7c34d5e480e95844470357212a0~tplv-a9rns2rl98-image.image",
       "count": 1,
       "uniques": 1
     }

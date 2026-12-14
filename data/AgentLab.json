@@ -1,7 +1,7 @@
 {
   "repo": "AgentLab",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-08T15:00:06.759049+00:00",
+  "last_updated": "2026-12-14T15:00:07.752354+00:00",
   "stars": 8,
   "forks": 0,
   "description": "AgentLab - Pioneering Multi-Agent AI for Education. Student-led research at Gies College of Business exploring how intelligent agent teams can transform learning experiences.",
@@ -1195,6 +1195,30 @@
       "uniques": 0
     },
     "2026-12-07": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-09": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-10": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-11": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-12": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-13": {
       "count": 0,
       "uniques": 0
     }
@@ -2391,6 +2415,30 @@
     "2026-12-07": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-08": {
+      "count": 2,
+      "uniques": 1
+    },
+    "2026-12-09": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-10": {
+      "count": 5,
+      "uniques": 3
+    },
+    "2026-12-11": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-12": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-13": {
+      "count": 32,
+      "uniques": 19
     }
   },
   "referrers": [
@@ -2412,15 +2460,15 @@
   ],
   "paths": [
     {
-      "path": "/vishalsachdev/AgentLab",
-      "title": "Overview",
-      "count": 6,
-      "uniques": 4
-    },
-    {
       "path": "/vishalsachdev/AgentLab/blob/main/CLAUDE.md",
       "title": "/blob/main/CLAUDE.md",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/AgentLab",
+      "title": "Overview",
+      "count": 1,
       "uniques": 1
     },
     {
