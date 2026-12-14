@@ -30,11 +30,13 @@ RETRY_WAIT_SECONDS = 5
 def gh_request(path: str, token: str) -> dict | list | None:
     """Make an authenticated GitHub API request."""
     url = f"{GITHUB_API}{path}"
-    req = urllib.request.Request(url)
-    req.add_header("Authorization", f"token {token}")
-    req.add_header("Accept", "application/vnd.github.v3+json")
-    req.add_header("User-Agent", "github-stats-tracker")
     for attempt in range(1, REQUEST_ATTEMPTS + 1):
+        # A new Request for each attempt: urlopen changes the object when a
+        # proxy is set, so a reused one may not repeat the same request.
+        req = urllib.request.Request(url)
+        req.add_header("Authorization", f"token {token}")
+        req.add_header("Accept", "application/vnd.github.v3+json")
+        req.add_header("User-Agent", "github-stats-tracker")
         try:
             with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT_SECONDS) as resp:
                 return json.loads(resp.read().decode())
