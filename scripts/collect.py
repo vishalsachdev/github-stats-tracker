@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import sys
+import time
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
@@ -21,6 +22,9 @@ from pathlib import Path
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 GITHUB_API = "https://api.github.com"
+REQUEST_TIMEOUT_SECONDS = 30
+REQUEST_ATTEMPTS = 3
+RETRY_WAIT_SECONDS = 5
 
 
 def gh_request(path: str, token: str) -> dict | list | None:
@@ -30,18 +34,31 @@ def gh_request(path: str, token: str) -> dict | list | None:
     req.add_header("Authorization", f"token {token}")
     req.add_header("Accept", "application/vnd.github.v3+json")
     req.add_header("User-Agent", "github-stats-tracker")
-    try:
-        with urllib.request.urlopen(req) as resp:
-            return json.loads(resp.read().decode())
-    except urllib.error.HTTPError as e:
-        if e.code == 403 and "rate limit" in e.read().decode().lower():
-            print(f"  Rate limited on {path}", file=sys.stderr)
-        elif e.code == 404:
-            # Traffic endpoints return 404 for repos with zero traffic
+    for attempt in range(1, REQUEST_ATTEMPTS + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT_SECONDS) as resp:
+                return json.loads(resp.read().decode())
+        except urllib.error.HTTPError as e:
+            if e.code == 403 and "rate limit" in e.read().decode().lower():
+                print(f"  Rate limited on {path}", file=sys.stderr)
+            elif e.code == 404:
+                # Traffic endpoints return 404 for repos with zero traffic
+                return None
+            else:
+                print(f"  HTTP {e.code} on {path}", file=sys.stderr)
             return None
-        else:
-            print(f"  HTTP {e.code} on {path}", file=sys.stderr)
-        return None
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            # No answer, a stalled read or a reset connection. Without the
+            # timeout a stalled read blocked the launchd job for days
+            # (2026-12-11). Retry, then fail the run: a missing answer must
+            # not be recorded as zero traffic.
+            print(
+                f"  Network error on {path} (attempt {attempt}/{REQUEST_ATTEMPTS}): {e}",
+                file=sys.stderr,
+            )
+            if attempt == REQUEST_ATTEMPTS:
+                raise
+            time.sleep(RETRY_WAIT_SECONDS * attempt)
 
 
 def get_public_repos(owner: str, token: str) -> list[dict]:
