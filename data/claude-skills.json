@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-15T15:00:07.568298+00:00",
+  "last_updated": "2026-12-16T15:00:06.978483+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1221,6 +1221,14 @@
     "2026-12-13": {
       "count": 5,
       "uniques": 2
+    },
+    "2026-12-14": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-12-15": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2439,6 +2447,14 @@
     "2026-12-13": {
       "count": 11,
       "uniques": 11
+    },
+    "2026-12-14": {
+      "count": 21,
+      "uniques": 13
+    },
+    "2026-12-15": {
+      "count": 19,
+      "uniques": 19
     }
   },
   "referrers": [
@@ -2448,12 +2464,12 @@
       "uniques": 14
     },
     {
-      "referrer": "Bing",
+      "referrer": "Google",
       "count": 5,
-      "uniques": 4
+      "uniques": 5
     },
     {
-      "referrer": "Google",
+      "referrer": "Bing",
       "count": 4,
       "uniques": 4
     },
@@ -2483,12 +2499,12 @@
       "uniques": 1
     },
     {
-      "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
+      "referrer": "DuckDuckGo",
+      "count": 2,
+      "uniques": 2
     },
     {
-      "referrer": "DuckDuckGo",
+      "referrer": "github.com",
       "count": 1,
       "uniques": 1
     },
@@ -2537,8 +2553,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 16,
-      "uniques": 14
+      "count": 15,
+      "uniques": 13
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2607,6 +2623,12 @@
       "uniques": 1
     },
     {
+      "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
+      "title": "/tree/main/quiz-generator",
+      "count": 4,
+      "uniques": 4
+    },
+    {
       "path": "/vishalsachdev/claude-skills/tree/main",
       "title": "/tree/main",
       "count": 3,
@@ -2617,12 +2639,6 @@
       "title": "/tree/main/vibe-coder-sdlc",
       "count": 3,
       "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
-      "title": "/tree/main/quiz-generator",
-      "count": 3,
-      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/remotion-best-practices/rules/can-decode.md",
@@ -2657,8 +2673,8 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
       "title": "/blob/main/timeline-generator/SKILL.md",
-      "count": 3,
-      "uniques": 3
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
@@ -3377,6 +3393,12 @@
     {
       "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/64c1e7c34d5e480e95844470357212a0~tplv-a9rns2rl98-image.image",
       "title": "rtask/64c1e7c34d5e480e95844470357212a0~tplv-a9rns2rl98-image.image",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/a4e65d81ab23439c810525ec75eb24b5~tplv-a9rns2rl98-image.image",
+      "title": "rtask/a4e65d81ab23439c810525ec75eb24b5~tplv-a9rns2rl98-image.image",
       "count": 1,
       "uniques": 1
     }
