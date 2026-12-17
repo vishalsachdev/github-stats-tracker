@@ -1,7 +1,7 @@
 {
   "repo": "learning-design-pillars",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-16T15:00:06.978483+00:00",
+  "last_updated": "2026-12-17T15:00:08.070699+00:00",
   "stars": 10,
   "forks": 1,
   "description": "Claude Code skills for applying evidence-based learning design principles (Four Pillars framework) with Canvas LMS integration via canvas-mcp",
@@ -1229,6 +1229,10 @@
     "2026-12-15": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-16": {
+      "count": 7,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2455,13 +2459,17 @@
     "2026-12-15": {
       "count": 7,
       "uniques": 7
+    },
+    "2026-12-16": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 10,
-      "uniques": 9
+      "count": 11,
+      "uniques": 10
     },
     {
       "referrer": "linkedin.com",
@@ -2508,8 +2516,8 @@
     {
       "path": "/vishalsachdev/learning-design-pillars",
       "title": "Overview",
-      "count": 12,
-      "uniques": 11
+      "count": 13,
+      "uniques": 12
     },
     {
       "path": "/vishalsachdev/learning-design-pillars/tree/main/skills/canvas-course-audit",
@@ -2520,18 +2528,18 @@
     {
       "path": "/vishalsachdev/learning-design-pillars/tree/main/docs",
       "title": "/tree/main/docs",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/learning-design-pillars/tree/main/skills",
-      "title": "/tree/main/skills",
-      "count": 1,
+      "count": 2,
       "uniques": 1
     },
     {
       "path": "/vishalsachdev/learning-design-pillars/tree/main",
       "title": "/tree/main",
+      "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/learning-design-pillars/tree/main/skills",
+      "title": "/tree/main/skills",
       "count": 1,
       "uniques": 1
     },
@@ -2664,6 +2672,12 @@
     {
       "path": "/vishalsachdev/learning-design-pillars/commit/986d536eedab785ec7838db07a24491403df9315",
       "title": "/commit/986d536eedab785ec7838db07a24491403df9315",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/learning-design-pillars/blob/main/README.md",
+      "title": "/blob/main/README.md",
       "count": 1,
       "uniques": 1
     }

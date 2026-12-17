@@ -1,7 +1,7 @@
 {
   "repo": "github-pages-with-jekyll",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-16T15:00:06.978483+00:00",
+  "last_updated": "2026-12-17T15:00:08.070699+00:00",
   "stars": 0,
   "forks": 0,
   "description": "",
@@ -1233,6 +1233,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2463,6 +2467,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [],
@@ -2470,6 +2478,12 @@
     {
       "path": "/vishalsachdev/github-pages-with-jekyll",
       "title": "Overview",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/github-pages-with-jekyll/issues/4",
+      "title": "/issues/4",
       "count": 1,
       "uniques": 1
     }

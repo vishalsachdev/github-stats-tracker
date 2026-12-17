@@ -1,7 +1,7 @@
 {
   "repo": "videos-to-textbook-to-telegram",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-16T15:00:06.978483+00:00",
+  "last_updated": "2026-12-17T15:00:08.070699+00:00",
   "stars": 0,
   "forks": 0,
   "description": "CLI demo: one lecture video becomes a textbook lesson, and the lesson becomes a course bot's knowledge",
@@ -113,6 +113,10 @@
     "2026-12-15": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-16": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -221,6 +225,10 @@
       "uniques": 1
     },
     "2026-12-15": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-16": {
       "count": 0,
       "uniques": 0
     }

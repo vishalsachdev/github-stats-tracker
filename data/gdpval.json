@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-16T15:00:06.978483+00:00",
+  "last_updated": "2026-12-17T15:00:08.070699+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1229,6 +1229,10 @@
     "2026-12-15": {
       "count": 6,
       "uniques": 5
+    },
+    "2026-12-16": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2455,13 +2459,17 @@
     "2026-12-15": {
       "count": 13,
       "uniques": 10
+    },
+    "2026-12-16": {
+      "count": 21,
+      "uniques": 13
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 8,
-      "uniques": 7
+      "count": 7,
+      "uniques": 6
     },
     {
       "referrer": "aocr.org",
@@ -2503,8 +2511,8 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 18,
-      "uniques": 17
+      "count": 17,
+      "uniques": 16
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",
@@ -2561,12 +2569,6 @@
       "uniques": 3
     },
     {
-      "path": "/vishalsachdev/gdpval/blob/main/AGENTS.md",
-      "title": "/blob/main/AGENTS.md",
-      "count": 3,
-      "uniques": 3
-    },
-    {
       "path": "/vishalsachdev/gdpval/blob/main/data/by_occupation.csv",
       "title": "/blob/main/data/by_occupation.csv",
       "count": 3,
@@ -2599,12 +2601,6 @@
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_metrics_candidates.md",
       "title": "/blob/main/GDPval_metrics_candidates.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/gdpval/blob/main/data/reference_links.csv",
-      "title": "/blob/main/data/reference_links.csv",
       "count": 2,
       "uniques": 2
     },
@@ -2649,6 +2645,18 @@
       "title": "/commits/main/GDPval_extracted.md",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/AGENTS.md",
+      "title": "/blob/main/AGENTS.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/data/reference_links.csv",
+      "title": "/blob/main/data/reference_links.csv",
+      "count": 1,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval.pdf",
