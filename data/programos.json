@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-17T15:00:08.070699+00:00",
+  "last_updated": "2026-12-18T15:00:08.487867+00:00",
   "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -995,6 +995,10 @@
       "uniques": 0
     },
     "2026-12-16": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-17": {
       "count": 1,
       "uniques": 1
     }
@@ -1991,6 +1995,10 @@
     "2026-12-16": {
       "count": 10,
       "uniques": 8
+    },
+    "2026-12-17": {
+      "count": 30,
+      "uniques": 10
     }
   },
   "referrers": [
@@ -2001,8 +2009,8 @@
     },
     {
       "referrer": "programos.illinihunt.org",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "agentlab.illinihunt.org",
@@ -2014,8 +2022,8 @@
     {
       "path": "/vishalsachdev/programos",
       "title": "Overview",
-      "count": 6,
-      "uniques": 5
+      "count": 5,
+      "uniques": 4
     },
     {
       "path": "/vishalsachdev/programos/blob/main/ARCHITECTURE.md",

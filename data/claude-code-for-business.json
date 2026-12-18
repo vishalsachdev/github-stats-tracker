@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-for-business",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-17T15:00:08.070699+00:00",
+  "last_updated": "2026-12-18T15:00:08.487867+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Build functional business tools using Claude Code \u2014 no coding experience required. An 8-video YouTube course.",
@@ -1233,6 +1233,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 3,
+      "uniques": 3
     }
   },
   "clones": {
@@ -2463,6 +2467,10 @@
     "2026-12-16": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-17": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "referrers": [
@@ -2502,8 +2510,8 @@
     {
       "path": "/vishalsachdev/claude-code-for-business",
       "title": "Overview",
-      "count": 1,
-      "uniques": 1
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-code-for-business/blob/main/exercises/01-first-contact",

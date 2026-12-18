@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-17T15:00:08.070699+00:00",
+  "last_updated": "2026-12-18T15:00:08.487867+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1233,6 +1233,10 @@
     "2026-12-16": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-17": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2463,6 +2467,10 @@
     "2026-12-16": {
       "count": 31,
       "uniques": 20
+    },
+    "2026-12-17": {
+      "count": 49,
+      "uniques": 44
     }
   },
   "referrers": [
@@ -2472,19 +2480,19 @@
       "uniques": 14
     },
     {
-      "referrer": "Google",
-      "count": 5,
-      "uniques": 5
-    },
-    {
-      "referrer": "Bing",
-      "count": 4,
-      "uniques": 4
-    },
-    {
       "referrer": "skills.sh",
       "count": 4,
       "uniques": 1
+    },
+    {
+      "referrer": "Google",
+      "count": 3,
+      "uniques": 3
+    },
+    {
+      "referrer": "Bing",
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "chatgpt.com",
@@ -2561,8 +2569,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 16,
-      "uniques": 14
+      "count": 9,
+      "uniques": 8
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2699,12 +2707,6 @@
     {
       "path": "/vishalsachdev/claude-skills/actions/runs/41339013713/job/124944837138",
       "title": "/actions/runs/41339013713/job/124944837138",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/README.md",
-      "title": "/blob/main/README.md",
       "count": 2,
       "uniques": 2
     },
@@ -2898,6 +2900,12 @@
       "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/SKILL.md",
       "title": "/blob/main/install-skill-tracker/SKILL.md",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 1,
       "uniques": 1
     },
     {
@@ -3407,6 +3415,12 @@
     {
       "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/a4e65d81ab23439c810525ec75eb24b5~tplv-a9rns2rl98-image.image",
       "title": "rtask/a4e65d81ab23439c810525ec75eb24b5~tplv-a9rns2rl98-image.image",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/f71bb7438ea9446a89c3cb128d0ae94b~tplv-a9rns2rl98-image.image",
+      "title": "rtask/f71bb7438ea9446a89c3cb128d0ae94b~tplv-a9rns2rl98-image.image",
       "count": 1,
       "uniques": 1
     }
