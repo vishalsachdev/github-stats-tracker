@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-18T15:00:08.487867+00:00",
+  "last_updated": "2026-12-19T15:00:08.096506+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1237,6 +1237,10 @@
     "2026-12-17": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-18": {
+      "count": 5,
+      "uniques": 4
     }
   },
   "clones": {
@@ -2471,6 +2475,10 @@
     "2026-12-17": {
       "count": 49,
       "uniques": 44
+    },
+    "2026-12-18": {
+      "count": 30,
+      "uniques": 26
     }
   },
   "referrers": [
@@ -2483,6 +2491,11 @@
       "referrer": "skills.sh",
       "count": 4,
       "uniques": 1
+    },
+    {
+      "referrer": "perplexity.ai",
+      "count": 4,
+      "uniques": 2
     },
     {
       "referrer": "Google",
@@ -2516,11 +2529,6 @@
     },
     {
       "referrer": "DuckDuckGo",
-      "count": 2,
-      "uniques": 2
-    },
-    {
-      "referrer": "perplexity.ai",
       "count": 2,
       "uniques": 2
     },
@@ -2685,6 +2693,12 @@
       "title": "/blob/main/math-function-plotter-plotly/SKILL.md",
       "count": 3,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/README.md",
+      "title": "/blob/main/install-skill-tracker/README.md",
+      "count": 3,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
@@ -2923,12 +2937,6 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/quiz-generator/references/distractor-writing-guide.md",
       "title": "/blob/main/quiz-generator/references/distractor-writing-guide.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/README.md",
-      "title": "/blob/main/install-skill-tracker/README.md",
       "count": 1,
       "uniques": 1
     },
