@@ -1,9 +1,9 @@
 {
   "repo": "canvas-mcp",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-20T15:00:05.893554+00:00",
+  "last_updated": "2026-12-21T15:00:08.792113+00:00",
   "stars": 352,
-  "forks": 117,
+  "forks": 118,
   "description": "Canvas LMS MCP server \u2014 up to 102 tools and 8 agent skills for students & educators. Works with Claude, Cursor, Codex, and 40+ agents.",
   "views": {
     "2026-02-02": {
@@ -1245,6 +1245,10 @@
     "2026-12-19": {
       "count": 38,
       "uniques": 30
+    },
+    "2026-12-20": {
+      "count": 35,
+      "uniques": 27
     }
   },
   "clones": {
@@ -2487,13 +2491,17 @@
     "2026-12-19": {
       "count": 133,
       "uniques": 71
+    },
+    "2026-12-20": {
+      "count": 102,
+      "uniques": 61
     }
   },
   "referrers": [
     {
       "referrer": "Google",
-      "count": 411,
-      "uniques": 319
+      "count": 398,
+      "uniques": 309
     },
     {
       "referrer": "aocr.org",
@@ -2502,22 +2510,17 @@
     },
     {
       "referrer": "github.com",
-      "count": 116,
-      "uniques": 85
+      "count": 114,
+      "uniques": 83
     },
     {
       "referrer": "search.brave.com",
-      "count": 27,
-      "uniques": 15
+      "count": 28,
+      "uniques": 14
     },
     {
       "referrer": "canvas-mcp.illinihunt.org",
-      "count": 25,
-      "uniques": 20
-    },
-    {
-      "referrer": "Bing",
-      "count": 23,
+      "count": 24,
       "uniques": 19
     },
     {
@@ -2526,9 +2529,14 @@
       "uniques": 22
     },
     {
+      "referrer": "Bing",
+      "count": 21,
+      "uniques": 17
+    },
+    {
       "referrer": "DuckDuckGo",
-      "count": 14,
-      "uniques": 13
+      "count": 15,
+      "uniques": 14
     },
     {
       "referrer": "teams.public.onecdn.static.microsoft",
@@ -2685,26 +2693,26 @@
     {
       "path": "/vishalsachdev/canvas-mcp",
       "title": "Overview",
-      "count": 910,
-      "uniques": 650
+      "count": 882,
+      "uniques": 630
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.19.0",
       "title": "/releases/tag/v1.19.0",
-      "count": 54,
-      "uniques": 40
-    },
-    {
-      "path": "/vishalsachdev/canvas-mcp/releases",
-      "title": "/releases",
-      "count": 46,
-      "uniques": 27
+      "count": 50,
+      "uniques": 38
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.20.0",
       "title": "/releases/tag/v1.20.0",
-      "count": 42,
-      "uniques": 36
+      "count": 44,
+      "uniques": 37
+    },
+    {
+      "path": "/vishalsachdev/canvas-mcp/releases",
+      "title": "/releases",
+      "count": 43,
+      "uniques": 25
     },
     {
       "path": "/vishalsachdev/canvas-mcp/releases/tag/v1.12.0",
@@ -2791,22 +2799,16 @@
       "uniques": 6
     },
     {
-      "path": "/vishalsachdev/canvas-mcp/blob/v1.19.0/README.md",
-      "title": "/blob/v1.19.0/README.md",
-      "count": 18,
-      "uniques": 12
-    },
-    {
-      "path": "/vishalsachdev/canvas-mcp/tree/main/skills",
-      "title": "/tree/main/skills",
-      "count": 18,
-      "uniques": 13
-    },
-    {
       "path": "/vishalsachdev/canvas-mcp/commits/main",
       "title": "/commits/main",
       "count": 18,
       "uniques": 7
+    },
+    {
+      "path": "/vishalsachdev/canvas-mcp/blob/main/tools/README.md",
+      "title": "/blob/main/tools/README.md",
+      "count": 18,
+      "uniques": 16
     },
     {
       "path": "/vishalsachdev/canvas-mcp/tree/main/tools",
@@ -2827,10 +2829,16 @@
       "uniques": 13
     },
     {
-      "path": "/vishalsachdev/canvas-mcp/blob/main/tools/README.md",
-      "title": "/blob/main/tools/README.md",
-      "count": 17,
-      "uniques": 15
+      "path": "/vishalsachdev/canvas-mcp/blob/v1.19.0/README.md",
+      "title": "/blob/v1.19.0/README.md",
+      "count": 16,
+      "uniques": 11
+    },
+    {
+      "path": "/vishalsachdev/canvas-mcp/tree/main/skills",
+      "title": "/tree/main/skills",
+      "count": 16,
+      "uniques": 12
     },
     {
       "path": "/vishalsachdev/canvas-mcp/pulls",

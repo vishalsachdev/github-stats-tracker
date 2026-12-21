@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-20T15:00:05.893554+00:00",
+  "last_updated": "2026-12-21T15:00:08.792113+00:00",
   "stars": 2,
   "forks": 3,
   "description": "",
@@ -1245,6 +1245,10 @@
     "2026-12-19": {
       "count": 3,
       "uniques": 1
+    },
+    "2026-12-20": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "clones": {
@@ -2487,6 +2491,10 @@
     "2026-12-19": {
       "count": 16,
       "uniques": 14
+    },
+    "2026-12-20": {
+      "count": 17,
+      "uniques": 11
     }
   },
   "referrers": [
@@ -2494,6 +2502,11 @@
       "referrer": "aocr.org",
       "count": 14,
       "uniques": 14
+    },
+    {
+      "referrer": "Google",
+      "count": 5,
+      "uniques": 5
     },
     {
       "referrer": "skills.sh",
@@ -2504,11 +2517,6 @@
       "referrer": "perplexity.ai",
       "count": 4,
       "uniques": 2
-    },
-    {
-      "referrer": "Google",
-      "count": 3,
-      "uniques": 3
     },
     {
       "referrer": "Bing",
@@ -2590,8 +2598,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 10,
-      "uniques": 9
+      "count": 12,
+      "uniques": 11
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2716,14 +2724,14 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
       "title": "/blob/main/timeline-generator/SKILL.md",
-      "count": 2,
-      "uniques": 2
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
       "title": "/blob/main/mermaid-generator/SKILL.md",
-      "count": 2,
-      "uniques": 2
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/readme-generator",
