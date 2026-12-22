@@ -1,7 +1,7 @@
 {
   "repo": "learning-design-pillars",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-21T15:00:08.792113+00:00",
+  "last_updated": "2026-12-22T16:06:45.804736+00:00",
   "stars": 10,
   "forks": 1,
   "description": "Claude Code skills for applying evidence-based learning design principles (Four Pillars framework) with Canvas LMS integration via canvas-mcp",
@@ -1247,6 +1247,10 @@
       "uniques": 0
     },
     "2026-12-20": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-21": {
       "count": 1,
       "uniques": 1
     }
@@ -2495,6 +2499,10 @@
     "2026-12-20": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-21": {
+      "count": 6,
+      "uniques": 6
     }
   },
   "referrers": [
@@ -2548,7 +2556,7 @@
     {
       "path": "/vishalsachdev/learning-design-pillars",
       "title": "Overview",
-      "count": 12,
+      "count": 13,
       "uniques": 10
     },
     {

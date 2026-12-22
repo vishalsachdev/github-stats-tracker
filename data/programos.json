@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-21T15:00:08.792113+00:00",
+  "last_updated": "2026-12-22T16:06:45.804736+00:00",
   "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -1011,6 +1011,10 @@
       "uniques": 0
     },
     "2026-12-20": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-21": {
       "count": 0,
       "uniques": 0
     }
@@ -2023,6 +2027,10 @@
     "2026-12-20": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-21": {
+      "count": 4,
+      "uniques": 4
     }
   },
   "referrers": [

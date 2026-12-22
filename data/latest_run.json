@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-21T15:00:08.792113+00:00",
-  "repos_checked": 91,
-  "repos_with_traffic": 91,
+  "collected_at": "2026-12-22T16:06:45.804736+00:00",
+  "repos_checked": 90,
+  "repos_with_traffic": 90,
   "repos_with_traffic_names": [
     "2025-in-review",
     "AgentLab",
@@ -17,7 +17,6 @@
     "ai-impact",
     "ai-innovation-engine",
     "ai-problem-framing",
-    "ai-taskforce",
     "api-demo",
     "badm211",
     "badm350-ai-learning-tools",

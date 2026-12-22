@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-21T15:00:08.792113+00:00",
+  "last_updated": "2026-12-22T16:06:45.804736+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1249,6 +1249,10 @@
     "2026-12-20": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-21": {
+      "count": 5,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2495,6 +2499,10 @@
     "2026-12-20": {
       "count": 5,
       "uniques": 5
+    },
+    "2026-12-21": {
+      "count": 5,
+      "uniques": 4
     }
   },
   "referrers": [
@@ -2543,8 +2551,14 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 19,
-      "uniques": 19
+      "count": 20,
+      "uniques": 20
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/data/tasks.parquet",
+      "title": "/blob/main/data/tasks.parquet",
+      "count": 7,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",
@@ -2563,12 +2577,6 @@
       "title": "/blob/main/README.md",
       "count": 5,
       "uniques": 5
-    },
-    {
-      "path": "/vishalsachdev/gdpval/blob/main/data/tasks.parquet",
-      "title": "/blob/main/data/tasks.parquet",
-      "count": 5,
-      "uniques": 1
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/examples_per_sector.md",
@@ -2625,12 +2633,6 @@
       "uniques": 1
     },
     {
-      "path": "/vishalsachdev/gdpval/blob/main/CLAUDE.md",
-      "title": "/blob/main/CLAUDE.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/gdpval/blob/main/data/task_schema.md",
       "title": "/blob/main/data/task_schema.md",
       "count": 2,
@@ -2671,6 +2673,12 @@
       "title": "/commits/main/GDPval_extracted.md",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/CLAUDE.md",
+      "title": "/blob/main/CLAUDE.md",
+      "count": 1,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/GDPval_metrics_candidates.md",
