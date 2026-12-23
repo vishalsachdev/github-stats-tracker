@@ -1,9 +1,9 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-22T16:06:45.804736+00:00",
-  "stars": 3,
-  "forks": 3,
+  "last_updated": "2026-12-23T15:00:04.711912+00:00",
+  "stars": 4,
+  "forks": 4,
   "description": "",
   "views": {
     "2026-02-02": {
@@ -1253,6 +1253,10 @@
     "2026-12-21": {
       "count": 11,
       "uniques": 9
+    },
+    "2026-12-22": {
+      "count": 31,
+      "uniques": 28
     }
   },
   "clones": {
@@ -2503,9 +2507,18 @@
     "2026-12-21": {
       "count": 19,
       "uniques": 18
+    },
+    "2026-12-22": {
+      "count": 148,
+      "uniques": 53
     }
   },
   "referrers": [
+    {
+      "referrer": "t.co",
+      "count": 20,
+      "uniques": 19
+    },
     {
       "referrer": "aocr.org",
       "count": 14,
@@ -2515,11 +2528,6 @@
       "referrer": "Google",
       "count": 6,
       "uniques": 6
-    },
-    {
-      "referrer": "t.co",
-      "count": 6,
-      "uniques": 5
     },
     {
       "referrer": "skills.sh",
@@ -2563,8 +2571,8 @@
     },
     {
       "referrer": "github.com",
-      "count": 1,
-      "uniques": 1
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "Yahoo",
@@ -2611,8 +2619,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 20,
-      "uniques": 18
+      "count": 39,
+      "uniques": 37
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2693,12 +2701,6 @@
       "uniques": 3
     },
     {
-      "path": "/vishalsachdev/claude-skills/tree/main",
-      "title": "/tree/main",
-      "count": 3,
-      "uniques": 3
-    },
-    {
       "path": "/vishalsachdev/claude-skills/tree/main/vibe-coder-sdlc",
       "title": "/tree/main/vibe-coder-sdlc",
       "count": 3,
@@ -2745,6 +2747,12 @@
       "title": "/blob/main/mermaid-generator/SKILL.md",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/tree/main",
+      "title": "/tree/main",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/readme-generator",
@@ -2949,6 +2957,12 @@
       "title": "/blob/main/install-skill-tracker/SKILL.md",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/HEAD/readme-generator/SKILL.md",
+      "title": "/blob/HEAD/readme-generator/SKILL.md",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/README.md",
@@ -3463,6 +3477,18 @@
     {
       "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/f71bb7438ea9446a89c3cb128d0ae94b~tplv-a9rns2rl98-image.image",
       "title": "rtask/f71bb7438ea9446a89c3cb128d0ae94b~tplv-a9rns2rl98-image.image",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/HEAD/course-description.md",
+      "title": "/blob/HEAD/course-description.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/HEAD/learning-design-checklist/SKILL.md",
+      "title": "/blob/HEAD/learning-design-checklist/SKILL.md",
       "count": 1,
       "uniques": 1
     }

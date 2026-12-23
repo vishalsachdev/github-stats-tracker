@@ -1,7 +1,7 @@
 {
   "repo": "practicum",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-22T16:06:45.804736+00:00",
+  "last_updated": "2026-12-23T15:00:04.711912+00:00",
   "stars": 0,
   "forks": 0,
   "description": "utilities for managing the course and tracking participation",
@@ -1253,6 +1253,10 @@
     "2026-12-21": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-22": {
+      "count": 2,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2503,6 +2507,10 @@
     "2026-12-21": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-22": {
+      "count": 5,
+      "uniques": 4
     }
   },
   "referrers": [
@@ -2513,6 +2521,12 @@
     }
   ],
   "paths": [
+    {
+      "path": "/vishalsachdev/practicum/blob/main/CLAUDE.md",
+      "title": "/blob/main/CLAUDE.md",
+      "count": 2,
+      "uniques": 2
+    },
     {
       "path": "/vishalsachdev/practicum",
       "title": "Overview",
@@ -2556,8 +2570,8 @@
       "uniques": 1
     },
     {
-      "path": "/vishalsachdev/practicum/blob/main/CLAUDE.md",
-      "title": "/blob/main/CLAUDE.md",
+      "path": "/vishalsachdev/practicum/commits/main/CLAUDE.md",
+      "title": "/commits/main/CLAUDE.md",
       "count": 1,
       "uniques": 1
     }

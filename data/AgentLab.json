@@ -1,7 +1,7 @@
 {
   "repo": "AgentLab",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-22T16:06:45.804736+00:00",
+  "last_updated": "2026-12-23T15:00:04.711912+00:00",
   "stars": 8,
   "forks": 0,
   "description": "AgentLab - Pioneering Multi-Agent AI for Education. Student-led research at Gies College of Business exploring how intelligent agent teams can transform learning experiences.",
@@ -1251,6 +1251,10 @@
       "uniques": 1
     },
     "2026-12-21": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-22": {
       "count": 0,
       "uniques": 0
     }
@@ -2503,6 +2507,10 @@
     "2026-12-21": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-22": {
+      "count": 3,
+      "uniques": 2
     }
   },
   "referrers": [
