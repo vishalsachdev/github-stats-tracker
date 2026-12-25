@@ -1,7 +1,7 @@
 {
   "repo": "nber",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-24T15:00:07.134066+00:00",
+  "last_updated": "2026-12-25T15:08:31.343504+00:00",
   "stars": 1,
   "forks": 0,
   "description": "NBER video transcript extraction and analysis",
@@ -1257,6 +1257,14 @@
     "2026-12-22": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-23": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-24": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2511,6 +2519,14 @@
     "2026-12-22": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-23": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-24": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [
@@ -2521,6 +2537,12 @@
     }
   ],
   "paths": [
+    {
+      "path": "/vishalsachdev/nber/blob/main/CLAUDE.md",
+      "title": "/blob/main/CLAUDE.md",
+      "count": 2,
+      "uniques": 2
+    },
     {
       "path": "/vishalsachdev/nber/blob/main/README.md",
       "title": "/blob/main/README.md",
@@ -2566,12 +2588,6 @@
     {
       "path": "/vishalsachdev/nber/commits/main/README.md",
       "title": "/commits/main/README.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/nber/blob/main/CLAUDE.md",
-      "title": "/blob/main/CLAUDE.md",
       "count": 1,
       "uniques": 1
     },

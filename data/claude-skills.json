@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-24T15:00:07.134066+00:00",
+  "last_updated": "2026-12-25T15:08:31.343504+00:00",
   "stars": 4,
   "forks": 4,
   "description": "",
@@ -1257,6 +1257,14 @@
     "2026-12-22": {
       "count": 31,
       "uniques": 28
+    },
+    "2026-12-23": {
+      "count": 20,
+      "uniques": 18
+    },
+    "2026-12-24": {
+      "count": 3,
+      "uniques": 3
     }
   },
   "clones": {
@@ -2511,13 +2519,21 @@
     "2026-12-22": {
       "count": 148,
       "uniques": 53
+    },
+    "2026-12-23": {
+      "count": 191,
+      "uniques": 27
+    },
+    "2026-12-24": {
+      "count": 40,
+      "uniques": 26
     }
   },
   "referrers": [
     {
       "referrer": "t.co",
-      "count": 20,
-      "uniques": 19
+      "count": 27,
+      "uniques": 25
     },
     {
       "referrer": "aocr.org",
@@ -2526,8 +2542,13 @@
     },
     {
       "referrer": "Google",
-      "count": 6,
-      "uniques": 6
+      "count": 7,
+      "uniques": 7
+    },
+    {
+      "referrer": "perplexity.ai",
+      "count": 5,
+      "uniques": 3
     },
     {
       "referrer": "skills.sh",
@@ -2535,19 +2556,14 @@
       "uniques": 1
     },
     {
-      "referrer": "perplexity.ai",
-      "count": 4,
-      "uniques": 2
-    },
-    {
       "referrer": "Bing",
       "count": 3,
       "uniques": 3
     },
     {
-      "referrer": "chatgpt.com",
-      "count": 2,
-      "uniques": 2
+      "referrer": "github.com",
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "skillsplayground.com",
@@ -2570,9 +2586,9 @@
       "uniques": 2
     },
     {
-      "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
+      "referrer": "chatgpt.com",
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "Yahoo",
@@ -2619,8 +2635,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 39,
-      "uniques": 37
+      "count": 50,
+      "uniques": 47
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2677,6 +2693,12 @@
       "uniques": 5
     },
     {
+      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/README.md",
+      "title": "/blob/main/install-skill-tracker/README.md",
+      "count": 5,
+      "uniques": 3
+    },
+    {
       "path": "/vishalsachdev/claude-skills/blob/main/canvas-course-audit/SKILL.md",
       "title": "/blob/main/canvas-course-audit/SKILL.md",
       "count": 4,
@@ -2687,12 +2709,6 @@
       "title": "/tree/main/paper-writing/references",
       "count": 4,
       "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/README.md",
-      "title": "/blob/main/install-skill-tracker/README.md",
-      "count": 4,
-      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
@@ -2737,16 +2753,16 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
-      "title": "/blob/main/timeline-generator/SKILL.md",
-      "count": 3,
-      "uniques": 3
-    },
-    {
       "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
       "title": "/blob/main/mermaid-generator/SKILL.md",
       "count": 3,
       "uniques": 3
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
+      "title": "/blob/main/timeline-generator/SKILL.md",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main",
@@ -3489,6 +3505,12 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/HEAD/learning-design-checklist/SKILL.md",
       "title": "/blob/HEAD/learning-design-checklist/SKILL.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/HEAD/complex-state-management/SKILL.md",
+      "title": "/blob/HEAD/complex-state-management/SKILL.md",
       "count": 1,
       "uniques": 1
     }

@@ -1,7 +1,7 @@
 {
   "repo": "cu-ride",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-24T15:00:07.134066+00:00",
+  "last_updated": "2026-12-25T15:08:31.343504+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Ride a bike through a 3D Champaign-Urbana, built from open maps. Help build the town.",
@@ -59,12 +59,12 @@
       "uniques": 0
     },
     "2026-12-23": {
-      "count": 0,
-      "uniques": 0
+      "count": 8,
+      "uniques": 2
     },
     "2026-12-24": {
-      "count": 0,
-      "uniques": 0
+      "count": 10,
+      "uniques": 4
     }
   },
   "clones": {
@@ -121,14 +121,74 @@
       "uniques": 0
     },
     "2026-12-23": {
-      "count": 0,
-      "uniques": 0
+      "count": 72,
+      "uniques": 36
     },
     "2026-12-24": {
-      "count": 0,
-      "uniques": 0
+      "count": 50,
+      "uniques": 33
     }
   },
-  "referrers": [],
-  "paths": []
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "cu-ride.illinihunt.org",
+      "count": 2,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/vishalsachdev/cu-ride",
+      "title": "Overview",
+      "count": 5,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues",
+      "title": "/issues",
+      "count": 4,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues/9",
+      "title": "/issues/9",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues/4",
+      "title": "/issues/4",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues/1",
+      "title": "/issues/1",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues/5",
+      "title": "/issues/5",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues/6",
+      "title": "/issues/6",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/issues/new",
+      "title": "/issues/new",
+      "count": 1,
+      "uniques": 1
+    }
+  ]
 }
