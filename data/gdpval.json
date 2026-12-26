@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-25T15:08:31.343504+00:00",
+  "last_updated": "2026-12-26T15:00:07.368132+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1265,6 +1265,10 @@
     "2026-12-24": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-12-25": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2527,6 +2531,10 @@
     "2026-12-24": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-12-25": {
+      "count": 6,
+      "uniques": 5
     }
   },
   "referrers": [
@@ -2537,8 +2545,8 @@
     },
     {
       "referrer": "Google",
-      "count": 5,
-      "uniques": 5
+      "count": 4,
+      "uniques": 4
     },
     {
       "referrer": "bytedance.larkoffice.com",
@@ -2575,8 +2583,8 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 19,
-      "uniques": 19
+      "count": 17,
+      "uniques": 17
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/tasks.parquet",
@@ -2629,12 +2637,6 @@
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/by_occupation.csv",
       "title": "/blob/main/data/by_occupation.csv",
-      "count": 3,
-      "uniques": 3
-    },
-    {
-      "path": "/vishalsachdev/gdpval/tree/main/app",
-      "title": "/tree/main/app",
       "count": 3,
       "uniques": 3
     },
@@ -2697,6 +2699,12 @@
       "title": "/commits/main/GDPval_extracted.md",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/gdpval/tree/main/app",
+      "title": "/tree/main/app",
+      "count": 1,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/CLAUDE.md",

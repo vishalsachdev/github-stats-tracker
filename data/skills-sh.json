@@ -1,7 +1,7 @@
 {
   "repo": "skills-sh",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-25T15:08:31.343504+00:00",
+  "last_updated": "2026-12-26T15:00:07.368132+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Longitudinal analysis of skills.sh ecosystem for vibe coder install guidance",
@@ -1265,6 +1265,10 @@
     "2026-12-24": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-25": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2527,6 +2531,10 @@
     "2026-12-24": {
       "count": 22,
       "uniques": 13
+    },
+    "2026-12-25": {
+      "count": 53,
+      "uniques": 6
     }
   },
   "referrers": [

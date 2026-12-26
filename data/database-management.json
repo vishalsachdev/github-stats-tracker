@@ -1,7 +1,7 @@
 {
   "repo": "database-management",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-25T15:08:31.343504+00:00",
+  "last_updated": "2026-12-26T15:00:07.368132+00:00",
   "stars": 1,
   "forks": 1,
   "description": "Database Management - An intelligent textbook",
@@ -1263,6 +1263,10 @@
       "uniques": 0
     },
     "2026-12-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-25": {
       "count": 0,
       "uniques": 0
     }
@@ -2527,6 +2531,10 @@
     "2026-12-24": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-12-25": {
+      "count": 8,
+      "uniques": 6
     }
   },
   "referrers": [
@@ -2709,8 +2717,8 @@
     {
       "path": "/vishalsachdev/database-management",
       "title": "Overview",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/database-management/tree/main/.claude-skills",

@@ -1,7 +1,7 @@
 {
   "repo": "cu-ride",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-25T15:08:31.343504+00:00",
+  "last_updated": "2026-12-26T15:00:07.368132+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Ride a bike through a 3D Champaign-Urbana, built from open maps. Help build the town.",
@@ -65,6 +65,10 @@
     "2026-12-24": {
       "count": 10,
       "uniques": 4
+    },
+    "2026-12-25": {
+      "count": 10,
+      "uniques": 1
     }
   },
   "clones": {
@@ -127,38 +131,42 @@
     "2026-12-24": {
       "count": 50,
       "uniques": 33
+    },
+    "2026-12-25": {
+      "count": 10,
+      "uniques": 6
     }
   },
   "referrers": [
     {
-      "referrer": "github.com",
-      "count": 2,
+      "referrer": "cu-ride.illinihunt.org",
+      "count": 3,
       "uniques": 2
     },
     {
-      "referrer": "cu-ride.illinihunt.org",
+      "referrer": "github.com",
       "count": 2,
-      "uniques": 1
+      "uniques": 2
     }
   ],
   "paths": [
     {
-      "path": "/vishalsachdev/cu-ride",
-      "title": "Overview",
-      "count": 5,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/cu-ride/issues",
       "title": "/issues",
-      "count": 4,
+      "count": 8,
       "uniques": 2
     },
     {
       "path": "/vishalsachdev/cu-ride/issues/9",
       "title": "/issues/9",
-      "count": 3,
-      "uniques": 1
+      "count": 7,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/cu-ride",
+      "title": "Overview",
+      "count": 5,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/cu-ride/issues/4",
@@ -187,6 +195,18 @@
     {
       "path": "/vishalsachdev/cu-ride/issues/new",
       "title": "/issues/new",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/pull/10",
+      "title": "/pull/10",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/cu-ride/pulls",
+      "title": "/pulls",
       "count": 1,
       "uniques": 1
     }

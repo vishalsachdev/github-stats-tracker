@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-25T15:08:31.343504+00:00",
+  "last_updated": "2026-12-26T15:00:07.368132+00:00",
   "stars": 4,
   "forks": 4,
   "description": "",
@@ -1265,6 +1265,10 @@
     "2026-12-24": {
       "count": 3,
       "uniques": 3
+    },
+    "2026-12-25": {
+      "count": 15,
+      "uniques": 5
     }
   },
   "clones": {
@@ -2527,13 +2531,17 @@
     "2026-12-24": {
       "count": 40,
       "uniques": 26
+    },
+    "2026-12-25": {
+      "count": 90,
+      "uniques": 21
     }
   },
   "referrers": [
     {
       "referrer": "t.co",
-      "count": 27,
-      "uniques": 25
+      "count": 28,
+      "uniques": 26
     },
     {
       "referrer": "aocr.org",
@@ -2562,8 +2570,8 @@
     },
     {
       "referrer": "github.com",
-      "count": 3,
-      "uniques": 3
+      "count": 2,
+      "uniques": 2
     },
     {
       "referrer": "skillsplayground.com",
@@ -2635,8 +2643,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 50,
-      "uniques": 47
+      "count": 52,
+      "uniques": 50
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2711,6 +2719,12 @@
       "uniques": 1
     },
     {
+      "path": "/vishalsachdev/claude-skills/tree/main/chartjs-generator/assets",
+      "title": "/tree/main/chartjs-generator/assets",
+      "count": 4,
+      "uniques": 1
+    },
+    {
       "path": "/vishalsachdev/claude-skills/tree/main/quiz-generator",
       "title": "/tree/main/quiz-generator",
       "count": 3,
@@ -2753,14 +2767,20 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
-      "title": "/blob/main/mermaid-generator/SKILL.md",
+      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
+      "title": "/blob/main/timeline-generator/SKILL.md",
       "count": 3,
       "uniques": 3
     },
     {
-      "path": "/vishalsachdev/claude-skills/blob/main/timeline-generator/SKILL.md",
-      "title": "/blob/main/timeline-generator/SKILL.md",
+      "path": "/vishalsachdev/claude-skills/tree/main/chartjs-generator",
+      "title": "/tree/main/chartjs-generator",
+      "count": 3,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
+      "title": "/blob/main/mermaid-generator/SKILL.md",
       "count": 2,
       "uniques": 2
     },
@@ -2807,12 +2827,6 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/claude-skills/tree/main/chartjs-generator",
-      "title": "/tree/main/chartjs-generator",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/claude-skills/tree/main/codebase-singularity",
       "title": "claude-skills/codebase-singularity at main \u00b7 vishalsachdev/claude-skills",
       "count": 2,
@@ -2847,12 +2861,6 @@
       "title": "/tree/main/install-skill-tracker",
       "count": 2,
       "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/tree/main/chartjs-generator/assets",
-      "title": "/tree/main/chartjs-generator/assets",
-      "count": 2,
-      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/concept-classifier",
