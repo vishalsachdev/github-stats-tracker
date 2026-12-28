@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-26T15:00:07.368132+00:00",
+  "last_updated": "2026-12-28T15:04:09.495615+00:00",
   "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -1033,6 +1033,14 @@
     "2026-12-25": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2063,13 +2071,21 @@
     "2026-12-25": {
       "count": 4,
       "uniques": 4
+    },
+    "2026-12-26": {
+      "count": 2,
+      "uniques": 2
+    },
+    "2026-12-27": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "programos.illinihunt.org",
@@ -2332,6 +2348,12 @@
     {
       "path": "/vishalsachdev/programos/issues/110",
       "title": "/issues/110",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/programos/issues/57",
+      "title": "/issues/57",
       "count": 1,
       "uniques": 1
     }

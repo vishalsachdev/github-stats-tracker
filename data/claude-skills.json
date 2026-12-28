@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-26T15:00:07.368132+00:00",
+  "last_updated": "2026-12-28T15:04:09.495615+00:00",
   "stars": 4,
   "forks": 4,
   "description": "",
@@ -1269,6 +1269,14 @@
     "2026-12-25": {
       "count": 15,
       "uniques": 5
+    },
+    "2026-12-26": {
+      "count": 15,
+      "uniques": 5
+    },
+    "2026-12-27": {
+      "count": 12,
+      "uniques": 10
     }
   },
   "clones": {
@@ -2535,13 +2543,21 @@
     "2026-12-25": {
       "count": 90,
       "uniques": 21
+    },
+    "2026-12-26": {
+      "count": 17,
+      "uniques": 11
+    },
+    "2026-12-27": {
+      "count": 11,
+      "uniques": 10
     }
   },
   "referrers": [
     {
       "referrer": "t.co",
-      "count": 28,
-      "uniques": 26
+      "count": 29,
+      "uniques": 27
     },
     {
       "referrer": "aocr.org",
@@ -2550,8 +2566,8 @@
     },
     {
       "referrer": "Google",
-      "count": 7,
-      "uniques": 7
+      "count": 6,
+      "uniques": 6
     },
     {
       "referrer": "perplexity.ai",
@@ -2590,8 +2606,8 @@
     },
     {
       "referrer": "DuckDuckGo",
-      "count": 2,
-      "uniques": 2
+      "count": 1,
+      "uniques": 1
     },
     {
       "referrer": "chatgpt.com",
@@ -2643,8 +2659,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 52,
-      "uniques": 50
+      "count": 50,
+      "uniques": 48
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2781,14 +2797,14 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/main/mermaid-generator/SKILL.md",
       "title": "/blob/main/mermaid-generator/SKILL.md",
-      "count": 2,
-      "uniques": 2
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main",
       "title": "/tree/main",
-      "count": 2,
-      "uniques": 2
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/readme-generator",
@@ -2987,6 +3003,18 @@
       "title": "/blob/HEAD/readme-generator/SKILL.md",
       "count": 2,
       "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/agentic-eval-first-development/SKILL.md",
+      "title": "/blob/main/agentic-eval-first-development/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/advanced-text-search-matching/SKILL.md",
+      "title": "/blob/main/advanced-text-search-matching/SKILL.md",
+      "count": 2,
+      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/README.md",
@@ -3429,12 +3457,6 @@
     {
       "path": "/tos-cn-i-ik7evvg4ik/rc/supertask/753c7c80d8cb44879ea7b8d9075d99c4~tplv-a9rns2rl98-image.image",
       "title": "rtask/753c7c80d8cb44879ea7b8d9075d99c4~tplv-a9rns2rl98-image.image",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/agentic-eval-first-development/SKILL.md",
-      "title": "/blob/main/agentic-eval-first-development/SKILL.md",
       "count": 1,
       "uniques": 1
     },

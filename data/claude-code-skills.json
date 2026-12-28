@@ -1,7 +1,7 @@
 {
   "repo": "claude-code-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-26T15:00:07.368132+00:00",
+  "last_updated": "2026-12-28T15:04:09.495615+00:00",
   "stars": 3,
   "forks": 2,
   "description": "Professional skills for Claude Code following the Agent Skills open specification",
@@ -1269,6 +1269,14 @@
     "2026-12-25": {
       "count": 2,
       "uniques": 1
+    },
+    "2026-12-26": {
+      "count": 1,
+      "uniques": 1
+    },
+    "2026-12-27": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "clones": {
@@ -2535,6 +2543,14 @@
     "2026-12-25": {
       "count": 28,
       "uniques": 14
+    },
+    "2026-12-26": {
+      "count": 12,
+      "uniques": 10
+    },
+    "2026-12-27": {
+      "count": 26,
+      "uniques": 14
     }
   },
   "referrers": [
@@ -2613,8 +2629,8 @@
     {
       "path": "/vishalsachdev/claude-code-skills",
       "title": "Overview",
-      "count": 9,
-      "uniques": 9
+      "count": 6,
+      "uniques": 6
     },
     {
       "path": "/vishalsachdev/claude-code-skills/blob/main/skills/start-session/SKILL.md",
@@ -2627,12 +2643,6 @@
       "title": "/tree/main/skills/paper-writing/scripts",
       "count": 4,
       "uniques": 4
-    },
-    {
-      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/references/STYLE.md",
-      "title": "/blob/main/skills/paper-writing/references/STYLE.md",
-      "count": 4,
-      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-code-skills/tree/main/skills/paper-writing/assets",
@@ -2657,12 +2667,6 @@
       "title": "/tree/main/skills/formbuilder-admin",
       "count": 2,
       "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/claude-code-skills/tree/main",
-      "title": "/tree/main",
-      "count": 2,
-      "uniques": 1
     },
     {
       "path": "/vishalsachdev/claude-code-skills/tree/main/skills/paper-writing/references",
@@ -2725,12 +2729,6 @@
       "uniques": 2
     },
     {
-      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/SKILL.md",
-      "title": "/blob/main/skills/paper-writing/SKILL.md",
-      "count": 2,
-      "uniques": 2
-    },
-    {
       "path": "/vishalsachdev/claude-code-skills/commit/ec41a824a2f4d8d55cbaf74233e3d5f717338fb7",
       "title": "/commit/ec41a824a2f4d8d55cbaf74233e3d5f717338fb7",
       "count": 2,
@@ -2740,6 +2738,30 @@
       "path": "/vishalsachdev/claude-code-skills/commit/542096af468d1bc1099b41995e77c5538e0f6f56",
       "title": "/commit/542096af468d1bc1099b41995e77c5538e0f6f56",
       "count": 2,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/llm-council/SKILL.md",
+      "title": "/blob/main/skills/llm-council/SKILL.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/references/STYLE.md",
+      "title": "/blob/main/skills/paper-writing/references/STYLE.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/tree/main",
+      "title": "/tree/main",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/paper-writing/SKILL.md",
+      "title": "/blob/main/skills/paper-writing/SKILL.md",
+      "count": 1,
       "uniques": 1
     },
     {
@@ -2787,12 +2809,6 @@
     {
       "path": "/vishalsachdev/claude-code-skills/blob/main/README.md",
       "title": "/blob/main/README.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-code-skills/blob/main/skills/llm-council/SKILL.md",
-      "title": "/blob/main/skills/llm-council/SKILL.md",
       "count": 1,
       "uniques": 1
     },

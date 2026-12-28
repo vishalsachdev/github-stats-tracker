@@ -1,7 +1,7 @@
 {
   "repo": "gdpval",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-26T15:00:07.368132+00:00",
+  "last_updated": "2026-12-28T15:04:09.495615+00:00",
   "stars": 3,
   "forks": 0,
   "description": "Interactive Streamlit app that helps instructors design AI-resilient assignments using real-world task patterns from the GDPval benchmark.",
@@ -1269,6 +1269,14 @@
     "2026-12-25": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-27": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2535,6 +2543,14 @@
     "2026-12-25": {
       "count": 6,
       "uniques": 5
+    },
+    "2026-12-26": {
+      "count": 5,
+      "uniques": 2
+    },
+    "2026-12-27": {
+      "count": 9,
+      "uniques": 5
     }
   },
   "referrers": [
@@ -2545,8 +2561,8 @@
     },
     {
       "referrer": "Google",
-      "count": 4,
-      "uniques": 4
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "bytedance.larkoffice.com",
@@ -2583,8 +2599,8 @@
     {
       "path": "/vishalsachdev/gdpval",
       "title": "Overview",
-      "count": 17,
-      "uniques": 17
+      "count": 15,
+      "uniques": 15
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/data/tasks.parquet",
@@ -2599,12 +2615,6 @@
       "uniques": 5
     },
     {
-      "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",
-      "title": "/blob/main/GDPval_extracted.md",
-      "count": 4,
-      "uniques": 4
-    },
-    {
       "path": "/vishalsachdev/gdpval/blob/main/data/examples_per_sector.md",
       "title": "/blob/main/data/examples_per_sector.md",
       "count": 4,
@@ -2615,6 +2625,12 @@
       "title": "/find/main",
       "count": 4,
       "uniques": 4
+    },
+    {
+      "path": "/vishalsachdev/gdpval/blob/main/GDPval_extracted.md",
+      "title": "/blob/main/GDPval_extracted.md",
+      "count": 3,
+      "uniques": 3
     },
     {
       "path": "/vishalsachdev/gdpval/blob/main/README.md",
