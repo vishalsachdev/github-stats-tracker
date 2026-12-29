@@ -1,7 +1,7 @@
 {
   "repo": "codex-for-business-students",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-28T15:04:09.495615+00:00",
+  "last_updated": "2026-12-29T15:00:06.912141+00:00",
   "stars": 2,
   "forks": 0,
   "description": "Learn Codex in Codex - Built for MBAs, Undergrad Biz Majors, PMs, Analysts & Aspiring Founders",
@@ -1193,6 +1193,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "clones": {
@@ -2383,6 +2387,10 @@
     "2026-12-27": {
       "count": 1,
       "uniques": 1
+    },
+    "2026-12-28": {
+      "count": 6,
+      "uniques": 3
     }
   },
   "referrers": [
@@ -2449,6 +2457,12 @@
   ],
   "paths": [
     {
+      "path": "/vishalsachdev/codex-for-business-students",
+      "title": "Overview",
+      "count": 4,
+      "uniques": 4
+    },
+    {
       "path": "/vishalsachdev/codex-for-business-students/tree/main/articles",
       "title": "/tree/main/articles",
       "count": 3,
@@ -2464,12 +2478,6 @@
       "path": "/vishalsachdev/codex-for-business-students/tree/main/lesson-modules/2-vibe-coding/2.1-setup",
       "title": "codex-for-business-students/lesson-modules/2-vibe-coding at main \u00b7 vishalsach...",
       "count": 3,
-      "uniques": 2
-    },
-    {
-      "path": "/vishalsachdev/codex-for-business-students",
-      "title": "Overview",
-      "count": 2,
       "uniques": 2
     },
     {

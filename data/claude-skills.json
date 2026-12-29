@@ -1,7 +1,7 @@
 {
   "repo": "claude-skills",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-28T15:04:09.495615+00:00",
+  "last_updated": "2026-12-29T15:00:06.912141+00:00",
   "stars": 4,
   "forks": 4,
   "description": "",
@@ -1277,6 +1277,10 @@
     "2026-12-27": {
       "count": 12,
       "uniques": 10
+    },
+    "2026-12-28": {
+      "count": 11,
+      "uniques": 9
     }
   },
   "clones": {
@@ -2551,6 +2555,10 @@
     "2026-12-27": {
       "count": 11,
       "uniques": 10
+    },
+    "2026-12-28": {
+      "count": 17,
+      "uniques": 11
     }
   },
   "referrers": [
@@ -2571,7 +2579,7 @@
     },
     {
       "referrer": "perplexity.ai",
-      "count": 5,
+      "count": 6,
       "uniques": 3
     },
     {
@@ -2586,8 +2594,8 @@
     },
     {
       "referrer": "github.com",
-      "count": 2,
-      "uniques": 2
+      "count": 3,
+      "uniques": 3
     },
     {
       "referrer": "skillsplayground.com",
@@ -2659,8 +2667,8 @@
     {
       "path": "/vishalsachdev/claude-skills",
       "title": "Overview",
-      "count": 50,
-      "uniques": 48
+      "count": 53,
+      "uniques": 51
     },
     {
       "path": "/vishalsachdev/claude-skills/tree/main/chapter-content-generator",
@@ -2711,16 +2719,16 @@
       "uniques": 6
     },
     {
+      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/README.md",
+      "title": "/blob/main/install-skill-tracker/README.md",
+      "count": 6,
+      "uniques": 3
+    },
+    {
       "path": "/vishalsachdev/claude-skills/tree/main/linkedin-announcement-generator",
       "title": "/tree/main/linkedin-announcement-generator",
       "count": 5,
       "uniques": 5
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/install-skill-tracker/README.md",
-      "title": "/blob/main/install-skill-tracker/README.md",
-      "count": 5,
-      "uniques": 3
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/canvas-course-audit/SKILL.md",
@@ -3015,6 +3023,12 @@
       "title": "/blob/main/advanced-text-search-matching/SKILL.md",
       "count": 2,
       "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/claude-skills/blob/main/visual-prompt-six-levers/SKILL.md",
+      "title": "/blob/main/visual-prompt-six-levers/SKILL.md",
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/vishalsachdev/claude-skills/blob/main/README.md",
@@ -3427,12 +3441,6 @@
     {
       "path": "/vishalsachdev/claude-skills/blob/1ab9e614816a110977f98b85ee143510d72a88ab/start-session/SKILL.md",
       "title": "/blob/1ab9e614816a110977f98b85ee143510d72a88ab/start-session/SKILL.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/claude-skills/blob/main/visual-prompt-six-levers/SKILL.md",
-      "title": "/blob/main/visual-prompt-six-levers/SKILL.md",
       "count": 1,
       "uniques": 1
     },

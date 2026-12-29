@@ -1,7 +1,7 @@
 {
   "repo": "a2i-curriculum",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-28T15:04:09.495615+00:00",
+  "last_updated": "2026-12-29T15:00:06.912141+00:00",
   "stars": 0,
   "forks": 0,
   "description": "",
@@ -1277,6 +1277,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 3,
+      "uniques": 3
     }
   },
   "clones": {
@@ -2551,6 +2555,10 @@
     "2026-12-27": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-28": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [
@@ -2566,6 +2574,12 @@
     }
   ],
   "paths": [
+    {
+      "path": "/vishalsachdev/a2i-curriculum/blob/main/docs/curriculum/electives.md",
+      "title": "/blob/main/docs/curriculum/electives.md",
+      "count": 3,
+      "uniques": 3
+    },
     {
       "path": "/vishalsachdev/a2i-curriculum/commits/main/docs/metrics.md",
       "title": "/commits/main/docs/metrics.md",
@@ -2731,12 +2745,6 @@
     {
       "path": "/vishalsachdev/a2i-curriculum/commits/main/docs/proposal/imba-content-review-notes.md",
       "title": "/commits/main/docs/proposal/imba-content-review-notes.md",
-      "count": 1,
-      "uniques": 1
-    },
-    {
-      "path": "/vishalsachdev/a2i-curriculum/blob/main/docs/curriculum/electives.md",
-      "title": "/blob/main/docs/curriculum/electives.md",
       "count": 1,
       "uniques": 1
     },
