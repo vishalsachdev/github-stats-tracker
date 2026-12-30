@@ -1,7 +1,7 @@
 {
   "repo": "database-management",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-29T15:00:06.912141+00:00",
+  "last_updated": "2026-12-30T15:00:06.828363+00:00",
   "stars": 1,
   "forks": 1,
   "description": "Database Management - An intelligent textbook",
@@ -1279,6 +1279,10 @@
       "uniques": 0
     },
     "2026-12-28": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-29": {
       "count": 0,
       "uniques": 0
     }
@@ -2559,6 +2563,10 @@
     "2026-12-28": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-29": {
+      "count": 5,
+      "uniques": 4
     }
   },
   "referrers": [
