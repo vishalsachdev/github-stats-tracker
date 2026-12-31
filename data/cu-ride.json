@@ -1,7 +1,7 @@
 {
   "repo": "cu-ride",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-30T15:00:06.828363+00:00",
+  "last_updated": "2026-12-31T15:02:23.587324+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Ride a bike through a 3D Champaign-Urbana, built from open maps. Help build the town.",
@@ -83,6 +83,10 @@
       "uniques": 0
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -167,6 +171,10 @@
     "2026-12-29": {
       "count": 5608,
       "uniques": 4
+    },
+    "2026-12-30": {
+      "count": 1007,
+      "uniques": 13
     }
   },
   "referrers": [

@@ -1,7 +1,7 @@
 {
   "repo": "stripe-annual-letter-2025",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-30T15:00:06.828363+00:00",
+  "last_updated": "2026-12-31T15:02:23.587324+00:00",
   "stars": 0,
   "forks": 0,
   "description": "Interactive exploration of Stripe's 2025 annual letter by Patrick & John Collison",
@@ -1201,6 +1201,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "clones": {
@@ -2399,6 +2403,10 @@
     "2026-12-29": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-30": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "referrers": [],
@@ -2412,6 +2420,12 @@
     {
       "path": "/vishalsachdev/stripe-annual-letter-2025/blob/79544af7720efc50951471e121cdface5dd6395c/.github/workflows/pages.yml",
       "title": "stripe-annual-letter-2025/.github/workflows/pages.yml at 79544af7720efc509514...",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/vishalsachdev/stripe-annual-letter-2025",
+      "title": "Overview",
       "count": 1,
       "uniques": 1
     }

@@ -1,7 +1,7 @@
 {
   "repo": "programos",
   "owner": "vishalsachdev",
-  "last_updated": "2026-12-30T15:00:06.828363+00:00",
+  "last_updated": "2026-12-31T15:02:23.587324+00:00",
   "stars": 1,
   "forks": 0,
   "description": "An open-source AI coordinator for project and program teams. It works by email, answers from the team's git knowledge base with citations, and records decisions. Clone it and adapt it with your coding agent.",
@@ -1047,6 +1047,10 @@
       "uniques": 1
     },
     "2026-12-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-30": {
       "count": 0,
       "uniques": 0
     }
@@ -2095,12 +2099,16 @@
     "2026-12-29": {
       "count": 9,
       "uniques": 4
+    },
+    "2026-12-30": {
+      "count": 2,
+      "uniques": 2
     }
   },
   "referrers": [
     {
       "referrer": "github.com",
-      "count": 3,
+      "count": 2,
       "uniques": 1
     },
     {
@@ -2124,7 +2132,7 @@
     {
       "path": "/vishalsachdev/programos/blob/3362d7d313203f6d529ff884cf39c8c48e7c60b1/docs/illinois/email-quickstart.md",
       "title": "/blob/3362d7d313203f6d529ff884cf39c8c48e7c60b1/docs/illinois/email-quickstart.md",
-      "count": 3,
+      "count": 2,
       "uniques": 1
     },
     {
